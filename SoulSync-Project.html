@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="generator" content="pandoc" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
-  <title>SoulSync｜产品与技术项目书 V1.3.0 正式版</title>
+  <title>SoulSync｜产品与技术项目书 V1.4.0 评审稿</title>
   <style>
     html {
       color: #1a1a1a;
@@ -199,7 +199,7 @@ body[data-view=v11] span.cr9 .rv-del{display:inline!important}
 #edition{font:inherit;color:inherit;border:1px solid #c4b99e;border-radius:6px;background:white;padding:4px}
 #rv-filter{flex-wrap:wrap}
 :root:has([data-view=v12]),:root:has([data-view=v11]){--top:114px}
-body:not([data-view=past]) :is(#title-block-header,#rv-origin),body[data-view=past] :is(.rv-new,p[data-change],.rv-ins),body:not([data-view=review]) :is(#rv-side,#rv-tools,.rv-link),body:not([data-view=past]):not([data-view=v11]):not([data-view=v12]) #rv-history,body[data-view=read] .rv-del,[hidden]{display:none!important}
+body:not([data-view=past]) :is(#title-block-header,#rv-origin),body[data-view=past] :is(.rv-new,p[data-change],.rv-ins),body:not([data-view=review]) :is(#rv-side,#rv-tools,.rv-link),body:not([data-view=past]):not([data-view=v11]):not([data-view=v12]):not([data-view=v13]) #rv-history,body[data-view=read] .rv-del,[hidden]{display:none!important}
 .rv-ins,.rv-del{text-decoration:none;color:inherit;background:none}
 [data-view=review] .rv-ins,#rv-tools ins{background:#daf5e7;color:#075b40;text-decoration:underline;text-decoration-color:#57b58c;text-underline-offset:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 [data-view=review] .rv-del,#rv-tools del{background:#ffeaeb;color:#a42a3f;text-decoration:line-through;box-decoration-break:clone;-webkit-box-decoration-break:clone}
@@ -307,7 +307,7 @@ body:not([data-view=past]) :is(#title-block-header,#rv-origin),body[data-view=pa
 @media(max-width:650px){
  #rv-bar{gap:3px;height:56px;font-size:12px}
  #rv-all{font-size:0;padding:2px 6px}
- #rv-all:after{content:'50 项';font-size:12px}
+ #rv-all:after{content:'77 项';font-size:12px}
  #rv-modes button,#rv-move button,#rv-history button{padding:4px 6px;font-size:12px}
  #rv-modes{gap:0;padding:2px}
  #rv-menu{letter-spacing:-1px}
@@ -340,6 +340,18 @@ body:not([data-view=past]) :is(#title-block-header,#rv-origin),body[data-view=pa
  #rv-bar #rv-all{font-size:0;padding:2px 6px}
  :root:has([data-view=review]),:root:has([data-view=past]){--top:101px}
 }
+body:not([data-view=v13]) .only13,body:is([data-view=past],[data-view=v11],[data-view=v12],[data-view=v13]) .cr11,body[data-view=v13] :is(.rv-del,.rv-number){display:none!important}
+body[data-view=v13],:root:has([data-view=v13]){--top:114px}
+@media(max-width:850px){body[data-view=v13],:root:has([data-view=v13]){--top:101px}}
+#soul-outline,#soul-demo{padding:clamp(12px,3vw,26px);border:1px solid #b6d4cb;border-radius:16px;margin:1.4em 0;background:#f3f9f7;color:#173d36;scroll-margin-top:calc(var(--top) + 20px);line-height:1.75}
+#soul-outline details a{display:block;margin:.4em 0}#soul-outline summary{cursor:pointer;font-weight:600}
+#soul-demo .sd-me{background:#d5eee4;padding:12px 18px;border-radius:18px 18px 2px 18px;margin-left:auto;width:fit-content}
+#soul-demo .sd-bar{display:flex;justify-content:space-between;align-items:center;font-weight:600}
+#soul-demo button{font:inherit;font-size:.9em;cursor:pointer;color:#155347;background:white;border:1px solid #70a498;padding:9px 14px;margin:5px 6px 5px 0;border-radius:10px;min-height:44px}
+#soul-demo button:is(:hover,:focus-visible),#soul-demo button[data-sd=save]{background:#105d51;color:white}
+#soul-demo button:disabled{opacity:.5;cursor:default}#soul-demo :focus-visible{outline:3px solid #aa5510;outline-offset:2px}
+#soul-demo fieldset,#sd-proof{min-width:0;padding:12px;border:1px solid #c8dbd5;background:white;border-radius:12px;margin:12px 0}
+#soul-demo [data-sd=status]{display:block;color:#105d51}#sd-proof p{margin:.45em 0}
 </style>
 </head>
 <body data-view="read">
@@ -348,10 +360,10 @@ body:not([data-view=past]) :is(#title-block-header,#rv-origin),body[data-view=pa
 <button id="rv-menu" type="button" aria-controls="rv-index" aria-expanded="false">☰　目录</button>
 <a id="rv-brand" href="#rv-home"><svg width="29" height="29" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M24 10a10 10 0 1 0-10 14h5m-5-16h5a10 10 0 1 1-10 14" stroke="#65e0cb" stroke-width="3.6" stroke-linecap="round"/><circle cx="16" cy="16" r="2.6" fill="white"/></svg>SoulSync</a>
 <div id="rv-modes" role="group" aria-label="项目书阅读方式"><button data-mode="read" aria-pressed="true">阅读模式</button><button data-mode="review" aria-pressed="false">修订模式</button><button data-mode="past" aria-pressed="false">历史版本</button></div>
-<button id="rv-all" aria-haspopup="dialog">全部修订 · 50</button>
+<button id="rv-all" aria-haspopup="dialog">全部修订 · 77</button>
 </div>
 <div id="rv-tools"><div id="rv-context"></div><div id="rv-move"><button id="rv-prev" aria-label="上一处修订">‹ 上一处</button><button id="rv-count" aria-label="选择修订"></button><button id="rv-next" aria-label="下一处修订">下一处 ›</button></div></div>
-<div id="rv-history"><select id="edition" aria-label="历史版本"><option value="v12">V1.2.0 · 0776f1b</option><option value="v11">V1.1.0 · abde7fb</option><option value="past">V1.0.0 · d31996c</option></select><button data-compare>查看修订 →</button></div>
+<div id="rv-history"><select id="edition" aria-label="历史版本"><option value="v13">V1.3.0 · c5e4e8cd</option><option value="v12">V1.2.0 · 0776f1b</option><option value="v11">V1.1.0 · abde7fb</option><option value="past">V1.0.0 · d31996c</option></select><button data-compare>查看修订 →</button></div>
 </div>
 <div id="rv-home"></div>
 <aside id="rv-index" aria-label="项目书目录"><div id="rv-index-head">全书目录 <button id="rv-collapse">展开全部</button></div><nav id="TOC" role="doc-toc">
@@ -546,12 +558,12 @@ id="toc-808-需求与实现追踪矩阵">8.08　需求与实现追踪矩阵</a><
 </nav></aside>
 <button id="rv-shade" aria-label="收起目录" hidden></button>
 <aside id="rv-side" aria-label="修订理由"></aside>
-<dialog id="rv-picker" aria-labelledby="rv-pick-title"><div id="rv-pick-head"><div><strong id="rv-pick-title">全部修订</strong>　<small>V1.0.0 → V1.3.0 正式版</small></div><button aria-label="关闭" id="rv-close">×</button></div>
-<div id="rv-filter"><button data-type="全部" aria-pressed="true">全部 50</button><button data-type="愿景">愿景 2</button><button data-type="会话">会话 9</button><button data-type="差距">差距 10</button><button data-type="范围">范围 10</button><button data-type="补充">补充 16</button><button data-type="待评">待评 3</button></div><div id="rv-list"></div></dialog>
+<dialog id="rv-picker" aria-labelledby="rv-pick-title"><div id="rv-pick-head"><div><strong id="rv-pick-title">全部修订</strong>　<small>V1.0.0 → V1.4.0 评审稿</small></div><button aria-label="关闭" id="rv-close">×</button></div>
+<div id="rv-filter"><button data-type="全部" aria-pressed="true">全部 77</button><button data-type="成长">成长 27</button><button data-type="愿景">愿景 2</button><button data-type="会话">会话 9</button><button data-type="差距">差距 10</button><button data-type="范围">范围 10</button><button data-type="补充">补充 16</button><button data-type="待评">待评 3</button></div><div id="rv-list"></div></dialog>
 <noscript>已显示正式版正文。请在浏览器中启用 JavaScript 以查看修订与历史版本。</noscript>
 
 <main id="rv-main">
-<header class="rv-new" id="rv-cover"><div>SOULSYNC　 /　 <span class="rv11">V1.1.0</span><span class="only12">V1.2.0</span><span class="cr10">V1.3.0</span>　正式版</div><h1 class="title">产品与技术项目书</h1><p>八篇 · 78 节　　<span class="rv11">基于 V1.0.0 修订</span><span class="only12">基于 V1.1.0 修订 · CR-009</span><span class="priorVision">　　2026-12-24</span><span class="cr10">基于 V1.2.0 修订 · CR-010　　2026-12-25</span></p><button type="button" data-start class="cr10">本次 2 项修订　→</button><button type="button" class="rv11" data-compare11>对比 V1.2.0 →</button> <button class="only12" data-compare12>对比 V1.3.0 →</button> <a class="cr10" href="#rv-log10">本次变更记录</a> <a class="cr9" href="#rv-log9">CR-009 记录</a> <a href="#rv-log">CR-008 记录</a></header><header id="title-block-header">
+<header class="rv-new" id="rv-cover"><div>SOULSYNC　 /　 <span class="rv11">V1.1.0</span><span class="only12">V1.2.0</span><span class="only13">V1.3.0</span><span class="priorVision">　正式版</span><span class="cr11">V1.4.0　评审稿</span></div><h1 class="title">产品与技术项目书</h1><p>八篇 · 78 节　　<span class="rv11">基于 V1.0.0 修订</span><span class="only12">基于 V1.1.0 修订 · CR-009</span><span class="priorVision">　　2026-12-24</span><span class="cr11">基于 V1.3.0 修订 · CR-011　　2026-12-25</span><span class="only13">基于 V1.2.0 修订 · CR-010　　2026-12-25</span></p><button type="button" data-start class="cr11">本次 27 项修订　→</button><button type="button" class="rv11" data-compare11>对比 V1.2.0 →</button> <button class="only12" data-compare12>对比 V1.3.0 →</button> <button class="only13" data-compare13>对比 V1.4.0 →</button><a class="cr11" href="#rv-log11">本次变更记录</a> <a class="cr10" href="#rv-log10">CR-010 记录</a> <a class="cr9" href="#rv-log9">CR-009 记录</a> <a href="#rv-log">CR-008 记录</a></header><div id="soul-outline" class="cr11"><p><b>前三篇 · 阅读大纲</b>　从“上次为什么停下”到“这次我想怎么做”。方案 C 与失败不换服务已确认。新增场景、交互及测法供评审，不代表功能上线或本人验收。</p><p><b>记住什么</b>　本人允许保留的经历、作品、想法、感受和决定，连同发生时的背景、原话与后来的修正。保存一段对话、允许下次查阅、同意形成长期认识，是三个不同选择。</p><p><b>怎样理解</b>　从今天的问题出发，找到它与过去的联系，也寻找不支持原判断的证据。分清本人说过什么、后来做过什么、助手推测什么。本人能不同意、补充原因，或直接继续工作。</p><p><b>怎样看出价值</b>　先看这次是否少了一次误判、多了一个可行选项。再看过些日子，没有提示时，本人能否在陌生问题上主动查证、解释取舍。愿意听取意见和愿意照做分开记录。</p><details><summary>按 27 节阅读 · 点击章节进入正文</summary><h3>一　第二灵魂能为人带来什么</h3><a href="#101-产品愿景">1.01　产品愿景 · 从一生的积累到今天的选择</a><a href="#102-产品定义">1.02　产品定义 · 谁在理解，谁做决定</a><a href="#103-核心价值">1.03　核心价值 · 重新理解过去</a><a href="#104-核心原则">1.04　核心原则 · 允许有依据的分歧</a><a href="#105-目标用户">1.05　目标用户 · 同一个人的三个阶段</a><a href="#106-用户画像">1.06　用户画像 · 跟踪同一个人，避免贴标签</a><a href="#107-产品边界">1.07　产品边界 · 方法可以迁移，原始资料有边界</a><a href="#108-产品发展路线">1.08　产品发展路线 · 首个可验证成果</a><h3>二　用户能做什么，如何判断做到了</h3><a href="#201-prd">2.01　PRD · 首版要交付的判断能力</a><a href="#202-用户故事">2.02　用户故事 · US-006 · 我可以坚持自己的判断</a><a href="#203-用例设计">2.03　用例设计 · UC-002 · 当前配置不能证明过去决定</a><a href="#204-功能需求">2.04　功能需求 · 同一段经历如何贯穿已有需求</a><a href="#205-非功能需求">2.05　非功能需求 · N08、N09 · 分开观察帮助与成长</a><a href="#206-业务规则">2.06　业务规则 · 三种回答，三种后果</a><a href="#207-需求优先级">2.07　需求优先级 · 优先验证什么</a><a href="#208-mvp-范围">2.08　MVP 范围 · 最小体验与失败条件</a><a href="#209-验收标准">2.09　验收标准 · 验证同一个人能否作出更好的判断</a><h3>三　用户如何看懂、质疑和改变它</h3><a href="#301-用户心智模型">3.01　用户心智模型 · 我能分清三种声音吗</a><a href="#302-信息架构">3.02　信息架构 · 从当前判断回到原件</a><a href="#303-用户旅程">3.03　用户旅程 · 旅程 · 从自我怀疑到自己决定</a><a href="#304-页面结构">3.04　页面结构 · 首屏先给判断，展开才看细节</a><a href="#305-交互流程">3.05　交互流程 · 给旧经历加一句新说明</a><a href="#306-交互状态">3.06　交互状态 · 对话继续，保存另报结果</a><a href="#307-低保真原型">3.07　低保真原型 · LF-02 · 一次暂停的四个画面</a><a href="#308-高保真原型">3.08　高保真原型 · HF-02 · 重新理解一次暂停</a><a href="#309-设计系统">3.09　设计系统 · 证据标签与动作名称</a><a href="#310-可用性测试">3.10　可用性测试 · UT08 · 找回一句话之后</a></details><p><a href="#soul-demo">体验“重新理解一次暂停”</a>　<a href="#310-可用性测试">查看验证办法</a></p></div><header id="title-block-header">
 <h1 class="title">SoulSync｜产品与技术项目书</h1>
 <p><strong>产品与技术项目书　V1.0.0</strong>　2026-12-24 · 正式文档基线 · <a href="#hq100">HQ 接收与核对</a></p></header>
 
@@ -577,6 +589,8 @@ id="toc-808-需求与实现追踪矩阵">8.08　需求与实现追踪矩阵</a><
 <p>第二灵魂帮助人找回遗忘的经验，理解自身认知的形成与变化，发现不同经历之间潜在的联系，反思过去的判断，启发新的思想，探索尚未实现的可能。</p>
 <p>随着人工智能能力不断发展，人能够持续借助更强大的智能重新理解自己的过去、认识当下的自己，并自主塑造未来。</p>
 <p>无论技术如何更替、环境如何变化，个人始终拥有对自身经历、认知、身份与人生方向的最终决定权。</p></ins></div><p id="rev-21" data-change="21"><ins class="rv-ins"><strong>第一次使用。</strong>用空白账号打开普通对话，直接问“今晚怎么带孩子看月亮？”允许按需连接助手，无须先导入历史、建空间或学提示词。检查断线后能否继续，退出重开后能否在获准保留的同一对话里追问。</ins></p>
+
+<p class="cr11" id="rev-51" data-change="51"><ins class="rv-ins"><strong>从一生的积累到今天的选择</strong>　多年后再读一项决定，我希望看见当时有什么依据，后来发生了什么，今天还有哪些选择。即使我最终坚持原来的决定，我也能说清为什么。</ins></p>
 <h2 id="102-产品定义">1.02　产品定义</h2>
 <div class="post9"><strong>主责</strong>　高级产品经理　 · 　<strong>协作</strong>　AI治理负责人<br><strong>职责</strong>　确定产品对象及引导边界</div>
 <p id="rev-40" data-change="40" class="cr9"><ins class="rv-ins"><strong>核心原则 · 不要求管理会话，也不剥夺管理权。</strong> 即使从未给对话命名、分类或固定，用户也能在授权范围内接着做长期工作。习惯自己整理的人可以保留专门对话，主动组织知识和控制上下文。同一个人可随任务改变习惯，无需切换使用模式。</ins></p>
@@ -593,6 +607,8 @@ id="toc-808-需求与实现追踪矩阵">8.08　需求与实现追踪矩阵</a><
 <tr><td>思想与价值选择</td><td>支持用户自主提出问题、核实材料、比较论据。</td><td>禁止政治引导及任何形式的意识、信仰或价值观操控。不得用画像、情绪、选择性排序或重复提示推动立场转变。</td></tr>
 </tbody></table></div>
 <p>用户主动查询公共议题时，仅按请求提供可核验信息，区分事实、主张和不确定性。禁止政治劝服、动员、立场画像和定向推荐。未列明的主动引导场景需先评估目的、依据、风险和退出方式，未经评审不默认启用。</p>
+
+<p class="cr11" id="rev-52" data-change="52"><ins class="rv-ins"><strong>谁在理解，谁做决定</strong>　第一灵魂可以说“这次你理解错了”，也可以说“那时确实如此，现在我变了”。第二灵魂要听得出两者的区别，能提出与本人不同的解释，也要说得清依据和疑点。它不能代本人发言、承诺或定义人格。<br><b>已定方向 · 方案 C</b>　Hermes 提供通用工作能力。保留原版记忆实现，SoulSync 场景由第二灵魂独立承担长期个人记忆。当前对话、工作文件和业务系统仍各有自己的用途。</ins></p>
 <h2 id="103-核心价值">1.03　核心价值</h2>
 <div class="post9"><strong>主责</strong>　高级产品经理　 · 　<strong>协作</strong>　用户研究员<br><strong>职责</strong>　定义价值与验证信号</div>
 
@@ -604,6 +620,8 @@ id="toc-808-需求与实现追踪矩阵">8.08　需求与实现追踪矩阵</a><
 <tr><td>个人积累长期可控</td><td>用户能带走记录与关系，检查来源，决定何时允许系统使用。</td><td>更换接入方后证据引用是否有效？撤权后再次请求是否被阻止？</td></tr>
 </tbody></table></div>
 <p>同一用户、同类任务、相同权限下比较原生 Agent 和 SoulSync。先检查原有任务是否仍可完成，再评价理解、接续与纠错收益。满意度和回答长度只能作为辅助信号。</p>
+
+<p class="cr11" id="rev-53" data-change="53"><ins class="rv-ins"><strong>重新理解过去</strong>　只找回“我暂停过实验”，能回答发生过什么。再把当时的条件、后续行动和相反证据放在一起，本人也许会发现，原来把资源不足误当成了缺少毅力。另一种解释也可能不成立。价值在于本人获得了能核查的新思路，并能据此选择继续、改变方法或放弃。</ins></p>
 <h2 id="104-核心原则">1.04　核心原则</h2>
 <div class="post9"><strong>主责</strong>　AI治理负责人　 · 　<strong>协作</strong>　AI产品经理<br><strong>职责</strong>　明确不可越过的行为边界</div>
 
@@ -613,9 +631,11 @@ id="toc-808-需求与实现追踪矩阵">8.08　需求与实现追踪矩阵</a><
 <tr><td>主动帮助有边界</td><td>低风险、已授权且可撤销的适配可以自动发生。主动联想允许稍后查看、忽略和关闭。不得用隐蔽干预改变用户意愿。</td></tr>
 <tr><td>授权随目的与接收方核验</td><td>分别管理读取、整理、发布、修改与外发。切换模型或设备时重新核对已有授权范围。历史文本不能授予操作权限。</td></tr>
 <tr><td>记忆可迁移，原件受保护</td><td>保留来源、时间、版本与关联。通过受控接口执行变更，不允许 Agent 绕过规则覆盖原件。导出后应能重建关联并识别缺失项。</td></tr>
-<tr><td>工作能力连续</td><td>接入记忆时保留同授权下的原生工具、Skills、工作目录和任务状态。无法维持时，说明具体影响并由用户选择是否降级。</td></tr>
+<tr><td>工作能力连续</td><td>接入记忆时保留同授权下的原生工具、Skills、工作目录和任务状态。无法维持时，<span class="priorVision">说明具体影响并由用户选择是否降级。</span><span class="cr11"><del class="rv-del">说明具体影响并由用户选择是否降级。</del><ins class="rv-ins">说明失去的能力，等待本人选择。指定 Agent 失败后停止并报告，不自动更换服务。</ins></span></td></tr>
 <tr><td>过程可查，结果可核</td><td>记录实际调用、采用的证据、写入和失败状态。原因未知时如实标注。对多项请求逐项交代完成、遗漏和阻塞情况，发现前后矛盾时解释依据变化。</td></tr>
 </tbody></table></div>
+
+<p class="cr11" id="rev-54" data-change="54"><ins class="rv-ins"><strong>允许有依据的分歧</strong>　先回应眼前的问题。只有当旧经历能改变当前判断，且本人允许使用时，才提出相关联系。给出最有力的不同解释和能区分它的证据。本人说“不聊这个”就回到原任务，不继续劝说。接受建议不代表同意长期保存，拒绝建议也不改变已核实的事实。</ins></p>
 <h2 id="105-目标用户">1.05　目标用户</h2>
 <div class="post9"><strong>主责</strong>　用户研究员　 · 　<strong>协作</strong>　产品战略负责人<br><strong>职责</strong>　划分服务人群与验证次序</div>
 
@@ -626,6 +646,8 @@ id="toc-808-需求与实现追踪矩阵">8.08　需求与实现追踪矩阵</a><
 <tr><td>自主学习者</td><td>回答太密或重复已知内容，难以判断是否真正理解。</td><td>能选择解释深度，在后续问题中应用方法，并纠正系统对掌握程度的判断。</td></tr>
 <tr><td>低频使用者与缺少 AI 经验的个人</td><td>不熟悉技术术语，难以判断答案适用性或找回旧记录。</td><td>用日常语言完成任务，能找回依据、纠正误解和关闭提示。</td></tr>
 </tbody></table></div>
+
+<p class="cr11" id="rev-55" data-change="55"><ins class="rv-ins"><strong>同一个人的三个阶段</strong>　初次见面时，靠当次材料解决问题，不编造熟悉感。有了积累，能按需找回并解释经验。本人改变方向时，旧经验仍可查，旧结论不再替本人选路。三种情境都覆盖喜欢整理、从不整理及选择不用记忆的人。</ins></p>
 <h2 id="106-用户画像">1.06　用户画像</h2>
 <div class="post9"><strong>主责</strong>　用户研究员　 · 　<strong>协作</strong>　行业产品经理<br><strong>职责</strong>　建立任务画像并验证假设</div>
 
@@ -637,6 +659,8 @@ id="toc-808-需求与实现追踪矩阵">8.08　需求与实现追踪矩阵</a><
 <tr><td>偶尔求助的生活用户</td><td>只记得现象和大致时间，不记得文件名。</td><td>直接描述问题，对照过去记录，选出今天适用的步骤。</td><td>遇到相似经历时能否区分？无记录时会不会编造往事？</td></tr>
 </tbody></table></div>
 <p>验证时先观察用户如何完成最近一次真实任务，再请其独立操作原型。记录首次卡点、求助、误操作和最终成果。对照本人解释修订画像，保留与原假设不符的例子。</p>
+
+<p class="cr11" id="rev-56" data-change="56"><ins class="rv-ins"><strong>跟踪同一个人，避免贴标签</strong>　情境假设 · 一位研究者上月说“这周太忙，先停实验”，后来核对过配置。今天他问“我是不是总半途而废？”观察他能否核对经历、否定误读并选择下一步。核对配置不能证明训练已完成，暂停也不足以说明长期性格。该画像用于设计，未做真人访谈。</ins></p>
 <h2 id="107-产品边界">1.07　产品边界</h2>
 <div class="post9"><strong>主责</strong>　行业产品经理　 · 　<strong>协作</strong>　教师代表、科研代表、软件架构师<br><strong>职责</strong>　划定业务责任与数据归属</div>
 
@@ -733,18 +757,22 @@ id="toc-808-需求与实现追踪矩阵">8.08　需求与实现追踪矩阵</a><
 </table></details>
 <p><strong>首轮试用</strong>　选一个有完整实验记录的既有课题，在新会话中找回一项旧决定、核验一个论文指标并识别未完成的五折验证。人为提供一份有差异的配置副本，观察能否指出不可比之处。核对期间不得改写源码或启动计算。编造结果、混用数据划分或擅自启动训练均阻断扩大试用。</p>
 <h3>空间退出与共享记忆</h3><p>归档空间、解除引用、停用召回和彻底清除分别处理。操作前展示受影响的原件、共享节点和跨空间引用。归档保留共享关系，撤权后不得经其他空间绕回原件。彻底清除涉及备份和派生记录时，须说明可清除范围及未完成项。</p>
+
+<p class="cr11" id="rev-57" data-change="57"><ins class="rv-ins"><strong>方法可以迁移，原始资料有边界</strong>　例如，教师在获准使用的个人复盘里记下“先让学习者说判断依据，再给提示”。带科研新人时，第二灵魂可以建议先让新人解释对照组。说明这是方法类比，不能据此推断新人水平，也不把学生姓名、课堂原话或班级记录带进科研空间。若个人复盘不在许可范围，仅按当前问题回答。</ins></p>
 <h2 id="108-产品发展路线">1.08　产品发展路线</h2>
 <div class="post9"><strong>主责</strong>　产品战略负责人　 · 　<strong>协作</strong>　技术负责人<br><strong>职责</strong>　确定阶段目标与准入条件</div>
 
 <p>先验证通用工作能力，再按教学、科研的顺序完善专业空间。<span id="rev-11" data-change="11"><del class="rv-del">首版可使用科研任务检验通用能力，完整科研空间在教学空间试用后推进。</del><ins class="rv-ins">首次用一项中断的研究工作验证通用接续（UC-002）。跨助手续写教案留作教学空间的验证，完整科研空间在教学空间试用后推进。</ins></span>以下为建议阶段门槛，实际排期与开发授权另行确定。</p>
 <div style="overflow:auto"><table style="width:100%;min-width:34em"><thead><tr><th>阶段</th><th>交付范围</th><th>进入下一阶段前的证据</th></tr></thead><tbody><tr><td>准备 · 保护现有成果</td><td>盘点工程、隔离个人资产，恢复未提交成果，识别实际运行版本。</td><td>可在独立目录恢复和重建，关键差异均有说明，独立 QA 复核。</td></tr>
-<tr><td>一 · 日常工作迁移</td><td>优先解决 SOUL-09 第 4 项。首期接入完整原生 Agent，保留 LLM API 扩展边界。验证普通聊天、工具、授权回忆、纠正、重启及跨 Agent 接续。</td><td>相同权限下对照原生工作流程，验证任务完成、接续、证据定位和撤权。分别取得候选版本验证、独立 QA 和本人日常体验结论。</td></tr>
+<tr><td>一 · 日常工作迁移</td><td><span class="priorVision">优先解决 SOUL-09 第 4 项。</span><span class="cr11"><del class="rv-del">优先解决 SOUL-09 第 4 项。</del><ins class="rv-ins">优先在同一工程内查回历史依据并继续工作（UC-002）。</ins></span>首期接入完整原生 Agent，保留 LLM API 扩展边界。验证普通聊天、工具、授权回忆、纠正、重启及跨 Agent 接续。</td><td>相同权限下对照原生工作流程，验证任务完成、接续、证据定位和撤权。分别取得候选版本验证、独立 QA 和本人日常体验结论。</td></tr>
 <tr><td>二 · 教学空间</td><td>先打通课程包、课次、备课、授课与复盘，安排一线教师试用。全面教务管理暂不作为前提。</td><td>教师独立完成真实课次与修订，能核对出处、纠正错误和跨班复用。关键问题修复后复测，保留教师意见。</td></tr>
 <tr><td>三 · 科研空间</td><td>接入已有研究目录与实验记录，先验证只读回溯，再逐步开放受控执行和写作引用。</td><td>完成旧项目恢复、实验差异识别、指标追溯及授权后接续，研究者能独立复核。</td></tr>
 <tr><td>四 · 跨场景扩展</td><td>依据实际需求评估多设备、语音、独立部署与第三方接入，扩大日常生活场景验证。</td><td>在目标设备验证迁移、撤权、故障恢复与低经验用户可用性，逐项决定是否开放。</td></tr>
 </tbody></table></div>
 <p>各阶段以完成真实任务为验收单位。未验证项明确保留，严重数据风险优先处理。性能与效率指标依据对照测试确定，不能用单次演示代替持续使用证据。</p>
 <h1 id="第二篇-产品需求">第二篇　产品需求</h1>
+
+<p class="cr11" id="rev-58" data-change="58"><ins class="rv-ins"><strong>首个可验证成果</strong>　先在普通工作中走完一次“找回当时决定 → 核实现状 → 听取反例 → 本人选择 → 下次核对”。例如恢复一项中断研究，分清过去决定、当前配置和实际运行结果。该场景检验通用能力，不提前建设完整科研空间。</ins></p>
 <h2 id="201-prd">2.01　PRD</h2>
 <div class="post9"><strong>主责</strong>　高级产品经理　 · 　<strong>协作</strong>　AI产品经理、软件架构师<br><strong>职责</strong>　统筹版本目标、范围与依赖</div>
 
@@ -760,8 +788,10 @@ id="toc-808-需求与实现追踪矩阵">8.08　需求与实现追踪矩阵</a><
 <li><b>执行。</b>用户选择的原生 Agent 在有效权限内选择策略。历史资料作为证据处理。产生新写入、外发或费用前核对授权。长任务可查看进展、暂停或请求取消。</li>
 <li><b>交付。</b>逐项返回结果、依据、缺口和下一步。清楚区分建议、已尝试、已完成和结果未知。用户可展开事件与来源，纠正误判。</li>
 <li><b>延续。</b>按授权保留会话分支、任务回执与未完成事项。后台整理不得影响本轮交付，未确认推断不能改变个人正式事实。</li></ol>
-<p><b>依赖与失败处置。</b>原生 Agent、工程工具、记忆服务分别报告可用性。记忆故障时保留输入和任务，提供重试或普通模式，由用户选择。缺少必要证据时允许部分交付，不能用通用回答冒充个人回忆。云端、真实资产和付费验证分别受授权约束。</p>
+<p><b>依赖与失败处置。</b>原生 Agent、工程工具、记忆服务分别报告可用性。记忆故障时保留输入和任务，<span class="priorVision">提供重试或普通模式，由用户选择。</span><span class="cr11"><del class="rv-del">提供重试或普通模式，由用户选择。</del><ins class="rv-ins">由本人选择重试，或由原 Agent 仅用当前资料继续。</ins></span>缺少必要证据时允许部分交付，不能用通用回答冒充个人回忆。云端、真实资产和付费验证分别受授权约束。</p>
 <p><b>评审口径。</b>范围见 2.07～2.08，放行证据见 2.09。产品决定沿用 8.01～8.02。新增用例、测法和岗位分工为评审建议。需求确认、开发授权、上线验收分开记录。</p>
+
+<p class="cr11" id="rev-59" data-change="59"><ins class="rv-ins"><strong>首版要交付的判断能力</strong>　面对一次相似选择，用户能从日常对话里看到当时依据、后来变化、仍然未知的事，并决定沿用旧做法还是试另一条路。若只想完成眼前工作，可以直接跳过复盘。长期记忆按方案 C 提供，不以减少原生工作能力换取记忆。</ins></p>
 <h2 id="202-用户故事">2.02　用户故事</h2>
 <div class="post9"><strong>主责</strong>　产品经理　 · 　<strong>协作</strong>　用户研究员<br><strong>职责</strong>　将角色任务转化为可观察收益</div>
 
@@ -777,10 +807,12 @@ id="toc-808-需求与实现追踪矩阵">8.08　需求与实现追踪矩阵</a><
 <tr><td>US-014 个人资产所有者</td><td>切换服务商或退出某个空间时，希望控制既有资料继续被谁使用。</td><td>撤权后新请求受阻，共享知识仍按独立授权处理。</td><td>008</td></tr>
 <tr><td>US-015 高频工作者</td><td>后台整理与本机训练争用资源时，希望暂停整理而不丢失进度。</td><td>恢复后能核对待办与已处理记录，未知回执可查。</td><td>007</td></tr>
 </tbody></table></div>
+
+<p class="cr11" id="rev-60" data-change="60"><ins class="rv-ins"><strong>US-006 · 我可以坚持自己的判断</strong>　“我想沿用上次的实验方案。要是你发现这次条件不同，请拿出能让我核对的依据。即使我最后没采纳你的意见，也请帮我按这次决定继续。”可观察结果是本人能说出哪个条件变了、哪些仍待查，拒绝建议后仍可继续获准任务。</ins></p>
 <h2 id="203-用例设计">2.03　用例设计</h2>
 <div class="post9"><strong>主责</strong>　业务分析师　 · 　<strong>协作</strong>　行业产品经理、测试工程师<br><strong>职责</strong>　定义主流程、异常与后置状态</div>
 
-<p>UC 代表 Use Case（用例）。编号是稳定引用，数字不代表执行顺序、优先级或版本。UC-002 沿用“恢复历史研究”的原编号，关联 US-006、SOUL-09 第 4 项与 T03。其余编号为本篇建议登记。主要参与者是发起任务的人，服务和 Agent 为协作方。</p><div class="scroll9"><table><thead><tr><th>用例</th><th>触发与前提</th><th>主成功流程</th><th>备选与异常</th><th>后置条件与追踪</th></tr></thead><tbody><tr><td>UC-001 历史初始化</td><td>个人用户选择来源并授权导入，来源清单可读。</td><td>清点原件与附件 → 解析角色和分支 → 标记重复候选与缺件 → 核对后发布获准内容。</td><td>中断后按记录标识续办。无法判断的重复项保留来源，禁止自动合并。</td><td>分来源清单可对账，原件未改。S01、19、21 / T01</td></tr>
+<p>UC 代表 Use Case（用例）。编号是稳定引用，数字不代表执行顺序、优先级或版本。UC-002 沿用“恢复历史研究”的原编号，<span class="priorVision">关联 US-006、SOUL-09 第 4 项与 T03。</span><span class="cr11"><del class="rv-del">关联 US-006、SOUL-09 第 4 项与 T03。</del><ins class="rv-ins">关联 US-006 与 T03，核对历史决定、当前文件和运行回执。</ins></span>其余编号为本篇建议登记。主要参与者是发起任务的人，服务和 Agent 为协作方。</p><div class="scroll9"><table><thead><tr><th>用例</th><th>触发与前提</th><th>主成功流程</th><th>备选与异常</th><th>后置条件与追踪</th></tr></thead><tbody><tr><td>UC-001 历史初始化</td><td>个人用户选择来源并授权导入，来源清单可读。</td><td>清点原件与附件 → 解析角色和分支 → 标记重复候选与缺件 → 核对后发布获准内容。</td><td>中断后按记录标识续办。无法判断的重复项保留来源，禁止自动合并。</td><td>分来源清单可对账，原件未改。S01、19、21 / T01</td></tr>
 <tr><td>UC-002 恢复历史研究</td><td>研究者请求接续指定课题，身份已核实，历史与工程权限分别判定。</td><td>识别课题 → 回查原始依据 → 对照当前工程 → 分项交付差异与下一步。</td><td>见下方分支。</td><td>定位到可继续的对象，回溯本身无工程写入。S02、03、08、11、12、14 / T02、T03</td></tr>
 <tr><td>UC-003 日常回忆</td><td>用户描述旧问题，已允许检索相关资料。</td><td>按现象与时间找线索 → 展示可辨认的候选 → 核实当时做法及当前适用条件。</td><td>多个对象时只问能区分它们的关键信息，未找到时列出查找范围。</td><td>用户可打开来源或补充线索。S02、03、10 / T07</td></tr>
 <tr><td>UC-004 个性化学习</td><td>学习者指定主题与深度，允许使用相关学习记录。</td><td>确定已知基础 → 分层解释 → 按需展开 → 提供迁移练习。</td><td>用户只需结果时跳过教学，拒绝个性化时仅用本轮要求。</td><td>本轮深度符合要求，单次表现不固化为能力。S04、10 / T05</td></tr>
@@ -797,9 +829,11 @@ id="toc-808-需求与实现追踪矩阵">8.08　需求与实现追踪矩阵</a><
 <li>定位原始讨论、助手选项、本人决定及后续修订。遇到失效附件时保留引用，明确哪些结论无法复核。</li>
 <li>独立核对当前工作目录、版本、配置和运行日志。无工程权限时仅交付已授权的历史部分。旧知识有修订时并列依据，保留原文。</li>
 <li>列明仍适用、已变化和未证实的内容。遇到历史禁止修改与当前修改请求冲突，先询问例外范围。回溯不切分支、不改源码、不启动训练。</li>
-<li>用户选定下一步后按该动作重新核验权限，记录实际结果。故障时保存已完成步骤，提供重试或结束。仅找回聊天内容不能判定工程接续成功。</li></ol><h2 id="204-功能需求">2.04　功能需求</h2>
+<li>用户选定下一步后按该动作重新核验权限，记录实际结果。故障时保存已完成步骤，提供重试或结束。仅找回聊天内容不能判定工程接续成功。</li></ol>
+<p class="cr11" id="rev-61" data-change="61"><ins class="rv-ins"><strong>UC-002 · 当前配置不能证明过去决定</strong>　前提为只读核对 A17。本人说“现在是 4 通道，当时肯定选了 4”。先定位当时选择 1 通道的记录，再打开当前 4 通道配置，指出缺少变更理由和运行回执。可提议查改动记录，或按本人选择停下。缺少旧决定时只报告现状。旁聊中的猜测、旧授权和待执行计划均不能当作运行证据。</ins></p>
+<h2 id="204-功能需求">2.04　功能需求</h2>
 <div class="post9"><strong>主责</strong>　AI产品经理　 · 　<strong>协作</strong>　技术负责人、测试工程师<br><strong>职责</strong>　明确行为边界和功能判据</div>
-<p id="rev-41" data-change="41" class="cr9"><ins class="rv-ins"><strong>UR-01 · 首版必需，沿用 S01～S21 编号。</strong> S02、S13 支持按内容或指定会话恢复任务，普通模式按需展开历史、命名、固定和取消固定。S11 保留可用的原生工作能力。S19、S20 分别控制本轮是否读取以往内容、是否写入长期记忆、是否保存对话记录。三个选择相互独立，并可一次全部关闭。新对话、改名或固定均不改变授权。具体见 3.02～3.05。</ins></p>
+<p id="rev-41" data-change="41" class="cr9"><ins class="rv-ins"><strong>UR-01 · 首版必需，沿用 S01～S21 编号。</strong> S02、S13 支持按内容或指定会话恢复任务，普通模式按需展开历史、命名、固定和取消固定。S11 保留可用的原生工作能力。<span class="priorVision">S19、S20 分别控制本轮是否读取以往内容、是否写入长期记忆、是否保存对话记录。</span><span class="cr11"><del class="rv-del">S19、S20 分别控制本轮是否读取以往内容、是否写入长期记忆、是否保存对话记录。</del><ins class="rv-ins">分别控制历史读取（S02、S20）、长期写入（S19）和对话保存（S01）。</ins></span>三个选择相互独立，并可一次全部关闭。新对话、改名或固定均不改变授权。具体见 3.02～3.05。</ins></p>
 
 
 <p>编号沿用既有需求。末列为最小测试示例，预期结果须与原件、实际事件或产物比对。W 项只说明未来验证边界。</p><div class="scroll9"><table><thead><tr><th>编号与能力</th><th>应有行为</th><th>测试输入与通过判据</th></tr></thead><tbody><tr><td>S01 M 完整交流</td><td>保留获准分支、发言角色、时间和附件关系。</td><td>在两个分支分别选择第二项，回查各自的原选项，不串入排除分支。</td></tr>
@@ -824,7 +858,9 @@ id="toc-808-需求与实现追踪矩阵">8.08　需求与实现追踪矩阵</a><
 <tr><td>S20 M 召回与清除</td><td>区分停用、归档、解除引用、指定范围清除。</td><td>预览两个空间的共享项，撤权后测试索引与派生引用，无法处理的备份明确列出。</td></tr>
 <tr><td>S21 M 历史初始化</td><td>多来源导入、去重、对账、失败恢复。</td><td>重复导入含分叉和缺件的相同样本，逻辑记录不增加，各来源标识仍可查。</td></tr>
 </tbody></table></div>
-<h3>跨功能约束</h3><p>以下要求附着于原编号，避免新旧清单分别计数。S03/S11 支持 KeyMap、时间线、全文与原件回查，必要时换策略或向用户求证，不依赖向量服务。S10/S12 的主动联想可选择立即查看、稍后或忽略，撤权后重新检查。S11/S14 按请求项检查遗漏、矛盾及来源，风险较高时启动独立复核。S12/S19 的改进建议只能先形成可审查差异，隔离验证与正式发布分权。</p><h2 id="205-非功能需求">2.05　非功能需求</h2>
+<h3>跨功能约束</h3><p>以下要求附着于原编号，避免新旧清单分别计数。S03/S11 支持 KeyMap、时间线、全文与原件回查，必要时换策略或向用户求证，不依赖向量服务。S10/S12 的主动联想可选择立即查看、稍后或忽略，撤权后重新检查。S11/S14 按请求项检查遗漏、矛盾及来源，风险较高时启动独立复核。S12/S19 的改进建议只能先形成可审查差异，隔离验证与正式发布分权。</p>
+<p class="cr11" id="rev-62" data-change="62"><ins class="rv-ins"><strong>同一段经历如何贯穿已有需求</strong>　S01、S02 留下原话和出处，S03、S08 串起后续行动，S04、S09 区分误读与变化，S10 按本次目标说明。S11 保留的是原生工作能力，长期个人记忆按方案 C 替换。S11、S12 让原生 Agent 按需查询第二灵魂，简单查证无需额外角色推理。S14 分清找到、交给助手和实际引用。S15、S19～S21 支持查看、补充、撤回和追查来源。S13 按空间核权。选择保存聊天不自动写入长期认识。</ins></p>
+<h2 id="205-非功能需求">2.05　非功能需求</h2>
 <div class="post9"><strong>主责</strong>　软件架构师　 · 　<strong>协作</strong>　性能工程师、独立QA<br><strong>职责</strong>　制定质量场景与测量口径</div>
 
 <p>下列为可复测的质量要求。固定版本、设备、任务、授权、数据量和冷热状态。分别测量原生 Agent、宿主关闭记忆和宿主开启记忆。故障版可用于定位问题，稳定版本才用于设定目标。数值门槛在对照实验前登记，尚未批准的指标不得填作实测。</p><div class="scroll9"><table><thead><tr><th>质量属性</th><th>测量与取证</th><th>最低判定原则</th></tr></thead><tbody><tr><td>N01 响应速度</td><td>简单问答、深查分别记录发送至首次有效内容、任务完成时长，报告样本数、中位数及 P95。</td><td>加载动画不算有效响应。普通问答不等待后台批次，深查可看进展并停止。延迟增量目标待测。</td></tr>
@@ -837,11 +873,13 @@ id="toc-808-需求与实现追踪矩阵">8.08　需求与实现追踪矩阵</a><
 <tr><td>N08 易用与可控</td><td>分群记录独立完成人数、首次卡点、求助次数和误操作，复测纠正与撤销。</td><td>核心操作无需掌握技术术语，重要操作后能辨认结果。小样本不外推总体比例。</td></tr>
 <tr><td>N09 可迁移与兼容</td><td>导出后在隔离环境重建，抽查标识、证据、时间线与缺件。</td><td>不依赖原会话缓存。无法恢复的厂商状态须列清单，不能宣称完全迁移。</td></tr>
 </tbody></table></div>
+
+<p class="cr11" id="rev-63" data-change="63"><ins class="rv-ins"><strong>N08、N09 · 分开观察帮助与成长</strong>　本轮记录能否独立指出条件变化、核对原件、发现错引，以及需要几次提示。隔一段时间换一份陌生材料，先让本人独立判断，再按需提供帮助。另记换获准接入方后能否定位同一决定、来源与缺件。完整迁移仍按 S07 的优先级处理。</ins></p>
 <h2 id="206-业务规则">2.06　业务规则</h2>
 <div class="post9"><strong>主责</strong>　业务分析师　 · 　<strong>协作</strong>　AI治理负责人、安全工程师<br><strong>职责</strong>　建立权限、例外与冲突处理规则</div>
 
 <p>权限由确定性机制执行，Agent 在许可范围内选择方法。发生冲突时先约束受影响的动作，保留可继续的工作。以下规则适用于普通对话、后台任务与重试。</p><p id="rev-01" data-change="01"><ins class="rv-ins"><strong>关闭、暂停与清除的验收。</strong>给同一批模拟待办逐条编号，分别测试关闭记忆总开关、仅关闭整理、暂停整理和确认清除。总开关阻止新的记忆访问，仅关整理时回忆仍按自身授权执行。前三种操作在留存许可有效时都保留待办，重启后逐条核对进度和在途回执。清除只影响本人确认的范围。旧版关闭整理可能丢待办，复测通过前不得把它用作暂停。</ins></p><p id="rev-23" data-change="23"><ins class="rv-ins"><strong>“今天别整理”。</strong>先确认受影响的时段和材料，立即拦住相应的新处理，核对已在途的动作。分别说明哪些材料还能留存、哪些已无留存许可。仍获准保留的待办到期后重新核权，提前结束排除也不能丢单。撤回留存许可时立即停止使用并按撤回规则处置，不能默认继续保存。另行清空须单独确认。</ins></p><div class="scroll9"><table><thead><tr><th>事件</th><th>执行规则</th><th>核验依据</th></tr></thead><tbody><tr><td>R01 本轮诉求变化</td><td>输出偏好服从本轮要求。明确禁令与新动作冲突时展示来源，区分单次例外与长期变更，决定前暂停冲突动作。</td><td>本次选择、影响范围、后续有效状态</td></tr>
-<tr><td>R02 切换接入方</td><td>先校验角色限制与接收方授权，再按任务、角色、全局默认解析已允许配置。缺授权不传快照，不静默降级。</td><td>实际配置、目的地、拦截结果</td></tr>
+<tr><td>R02 切换接入方</td><td>先校验角色限制与接收方授权，再按任务、角色、全局默认解析已允许配置。<span class="priorVision">缺授权不传快照，不静默降级。</span><span class="cr11"><del class="rv-del">缺授权不传快照，不静默降级。</del><ins class="rv-ins">缺授权不传快照。执行失败时停下报告，不自动切换服务。</ins></span></td><td>实际配置、目的地、拦截结果</td></tr>
 <tr><td>R03 关闭记忆</td><td>停止新访问与后台派发，保留队列。已在途操作核对回执，关闭不等于抹除。</td><td>关闭时间及前后任务清单</td></tr>
 <tr><td>R04 撤销读取</td><td>阻止新读取，已进入上下文的数据说明残留范围。若要求停止使用，切换到不携带旧内容的干净上下文。</td><td>新请求与缓存检查，已外发数据另列</td></tr>
 <tr><td>R05 检索受阻</td><td>证据不足可换策略，多候选可澄清。资源紧张或持续无进展时给出已查范围、成本与继续选项。</td><td>不得把默认页数或时间窗当作历史边界</td></tr>
@@ -852,10 +890,12 @@ id="toc-808-需求与实现追踪矩阵">8.08　需求与实现追踪矩阵</a><
 <tr><td>R10 暂停整理</td><td>暂停中先处理安全停点，再标已暂停。保留检查点，区分已完成、待办、未知。</td><td>续办前后对账，清空另需确认</td></tr>
 <tr><td>R11 写入中断</td><td>核对每条操作与结果，不能依据最后一条推断整批完成。外发或收费回执不明时先对账。</td><td>模拟非连续 600 条落库后中断，逐项比较全集</td></tr>
 <tr><td>R12 版本同步失败</td><td>主数据保存与版本发布分别显示。重试前核验是否已发布，不预设具体事务实现。</td><td>同一变更仅发布一次，SS-ADR-06 仍为提案</td></tr>
-<tr><td>R13 库损坏</td><td>保护损坏现场，隔离修复。推荐等待或普通模式，由本人选择。禁止自动建空库替代。</td><td>原件未改、选择记录、恢复验证</td></tr>
+<tr><td>R13 库损坏</td><td>保护损坏现场，隔离修复。<span class="priorVision">推荐等待或普通模式，由本人选择。</span><span class="cr11"><del class="rv-del">推荐等待或普通模式，由本人选择。</del><ins class="rv-ins">可等待恢复，或由本人选择让原 Agent 仅用当前资料继续。</ins></span>禁止自动建空库替代。</td><td>原件未改、选择记录、恢复验证</td></tr>
 <tr><td>R14 结果审查</td><td>逐项检查请求覆盖、来源和矛盾。必要复核不可用时标未复核，不能声明整体完成。</td><td>实际产物、错误与未决项</td></tr>
 <tr><td>R15 自主改进</td><td>可提出 Skills 修订并隔离验证。仅获明确发布授权且可回退时生效，不能自行扩大权限或改写核心治理。</td><td>差异、验证、授权及回退点</td></tr>
 </tbody></table></div>
+
+<p class="cr11" id="rev-64" data-change="64"><ins class="rv-ins"><strong>三种回答，三种后果</strong>　“你理解错了”对应纠正推测，保留原话并复查相关推断。“那时是，现在变了”保留过去成立的条件，记录何时改变。“这次例外”依本人指定的范围处理。此处和 HF-02 的“仅本次”限定在当前这一次问答，回答结束、取消或中断即失效。同一任务次日接续也不自动带入。另行选择保存聊天不等于允许未来调用这项补充。只有范围不清且影响保存时才追问。本人不答不升级为长期认识。<br><b>已定执行规则</b>　指定 Agent 失败，直接报告原因、已做动作和未知结果，不自动换服务。只有记忆查询失败且原任务仍可做时，才由本人决定是否让同一 Agent 仅用当前资料继续。</ins></p>
 <h2 id="207-需求优先级">2.07　需求优先级</h2>
 <div class="post9"><strong>主责</strong>　产品负责人　 · 　<strong>协作</strong>　高级产品经理、技术负责人<br><strong>职责</strong>　决定必须交付和延期范围</div>
 
@@ -865,7 +905,9 @@ id="toc-808-需求与实现追踪矩阵">8.08　需求与实现追踪矩阵</a><
 <tr><td>W</td><td>S16、S17、S18</td><td>多端、语音及独立部署引入新的运行与同步边界，保留接口，不计入首版完成度。</td></tr>
 </tbody></table></div>
 <p><b>跨 Agent 的边界。</b>按 1.08 安排至少一次获准的跨 Agent 接续验证，检查能否找回同一决定及来源，缺条件标未验证。S07 完整迁移仍为 S，跨供应商状态等价不在首版保证内。若需把完整迁移列为首版硬条件，须单独变更优先级。</p>
-<p>教学空间先于科研空间。专业功能按后续里程碑安排，当前以通用空间验证科研任务。资产保护、授权与证据要求贯穿各阶段，不能由性能优化豁免。</p><h2 id="208-mvp-范围">2.08　MVP 范围</h2>
+<p>教学空间先于科研空间。专业功能按后续里程碑安排，当前以通用空间验证科研任务。资产保护、授权与证据要求贯穿各阶段，不能由性能优化豁免。</p>
+<p class="cr11" id="rev-65" data-change="65"><ins class="rv-ins"><strong>优先验证什么</strong>　保持 21 项需求和 15 项首版必需项不变。优先把旧决定、反例、本人纠正和下次使用串起来。会话管理体验排期后移，不删除相应验收要求。主动习惯分析和生活提醒不因本次例子提前进入首版。</ins></p>
+<h2 id="208-mvp-范围">2.08　MVP 范围</h2>
 <div class="post9"><strong>主责</strong>　高级产品经理　 · 　<strong>协作</strong>　技术负责人、独立QA<br><strong>职责</strong>　拆解最小交付与退出条件</div>
 
 <p><strong>最小可用版本的交付单位</strong>是一次能从历史资料出发、在实际工作对象上完成、经中断后仍可恢复的日常工作与学习过程。首项研发任务仅证明其中一段，不能代替整体验收。</p><div class="scroll9"><table><thead><tr><th>范围</th><th>本期包含</th><th>本期不作承诺</th></tr></thead><tbody><tr><td>工作入口</td><td>普通对话、基础空间、可用原生工具、工作目录、任务回执与继续工作。</td><td>多设备实时同步、语音控制、独立常驻服务。</td></tr>
@@ -874,7 +916,9 @@ id="toc-808-需求与实现追踪矩阵">8.08　需求与实现追踪矩阵</a><
 <tr><td>个性化与验证</td><td>按需召回、分层回答、来源核验、冲突确认、撤权和失败恢复。</td><td>不承诺全自动成长规划、医疗判断或所有领域的正确答案。</td></tr>
 <tr><td>专业应用</td><td>使用已有科研资料和隔离工程验证接续。</td><td>完整课程生产、成绩管理、实验编排与自动训练另行评审。</td></tr>
 </tbody></table></div>
-<h3>建议交付顺序</h3><ol><li>先确认可恢复基线、隔离样本、原生能力清单和权限。真实资料操作单独授权。</li><li>首项沿 UC-002 进行，使用受控样本找回决定，继续读取指定工程，核实缺失日志并检查副作用。对应 S11、S14、T03。</li><li>补齐历史导入、认知纠正、重启接续、个人学习和后台恢复。逐项覆盖全部 M，记录 S、C 的实际交付范围。</li><li>冻结候选版本，执行 2.09 与 8.08。交付使用说明、已知限制、恢复方案、独立 QA 原文和本人试用结果。由产品负责人裁决是否迁移日常工作。</li></ol><h2 id="209-验收标准">2.09　验收标准</h2>
+<h3>建议交付顺序</h3><ol><li>先确认可恢复基线、隔离样本、原生能力清单和权限。真实资料操作单独授权。</li><li>首项沿 UC-002 进行，使用受控样本找回决定，继续读取指定工程，核实缺失日志并检查副作用。对应 S11、S14、T03。</li><li>补齐历史导入、认知纠正、重启接续、个人学习和后台恢复。逐项覆盖全部 M，记录 S、C 的实际交付范围。</li><li>冻结候选版本，执行 2.09 与 8.08。交付使用说明、已知限制、恢复方案、独立 QA 原文和本人试用结果。由产品负责人裁决是否迁移日常工作。</li></ol>
+<p class="cr11" id="rev-66" data-change="66"><ins class="rv-ins"><strong>最小体验与失败条件</strong>　用一份合成经历、一份后续记录和一次本人纠正走通两次接触。第一次能提出有来源的另一种解释，第二次能尊重新决定。旧推测换个说法又出现，或本人只允许本次使用却影响下次，都算失败。一次体验只验证这条路径，不能代替首版验收。</ins></p>
+<h2 id="209-验收标准">2.09　验收标准</h2>
 <div class="post9"><strong>主责</strong>　独立QA负责人　 · 　<strong>协作</strong>　产品负责人、用户代表<br><strong>职责</strong>　设计验证与保留独立结论</div>
 <p id="rev-42" data-change="42" class="cr9"><ins class="rv-ins"><strong>UR-01 验收 · 关联 T02、T03、T08。</strong> 用 3.03 的两班教案，让一组从不整理，另一组命名并固定。次日应能独立打开二班正确的草稿，第十天能定位本人叫停发布的原话。不得要求回忆标题、重述全部背景或重新执行发布。取消固定后仍能查到原话。换成两个同名候选，验证澄清、都不是、纠错及返回原草稿。禁用回忆时仍可手动定位本人有权查看的记录。<br><strong>隐私验收。</strong> 分别测试三项开关的全部八种组合，核对实际输入、原生线程、待整理队列、长期库和会话存储。加测服务无法保证不留存时，发送前阻止请求。任何串用、越权、错误写入或误执行均不通过。自动化、真实助手、真人操作和本人验收分开记录。</ins></p>
 
@@ -899,22 +943,38 @@ id="toc-808-需求与实现追踪矩阵">8.08　需求与实现追踪矩阵</a><
 </tbody></table></div>
 <p><b>验收状态</b>　满足预期并有证据记为通过，出现反例记为失败，前提受阻或跳过记为未验证。未纳入版本的项目注明范围依据。分支自测不能替代合并候选复测，候选变化须复核受影响项目。</p>
 <p><b>放行条件</b>　逐项核对 2.04 的 M、适用业务规则、质量指标与必测场景。任何必需项失败或未验证均不得宣布完整通过。独立记录合并候选验证、QA 异议与本人日常任务验收。工具清单、实际试用周期、真实资料范围及数值门槛须在正式验收前确认。详见 <a href="#808-需求与实现追踪矩阵">8.08 追踪矩阵</a>。</p><h1 id="第三篇-用户体验与交互设计">第三篇　用户体验与交互设计</h1>
+
+<p class="cr11" id="rev-67" data-change="67"><ins class="rv-ins"><strong>验证同一个人能否作出更好的判断</strong>　建议用三组场景串联 T03、T04、T05、T06、T08。① A17 要求分别报告旧决定、当前文件、运行缺件，不改工程。② 对“总是放弃”的推测分别选仅本次、长期补充、拒绝联想，重开后检查实际引用范围。③ 在获准的另一个接入方核对纠正是否仍有效，缓存和派生摘要不能把已否决的结论当成现状。<br>将只找回原话与同时提供变化、反例的回答作对照。记录核对行为、下一步理由、独立迁移和反例，详见 3.10。拒绝建议不扣分。模拟演示、真实运行、本人体验和独立 QA 分栏，缺证保留未知。</ins></p>
 <h2 id="301-用户心智模型">3.01　用户心智模型</h2>
 <div class="post9"><strong>主责</strong>　用户研究员　 · 　<strong>协作</strong>　交互设计师<br><strong>职责</strong>　验证任务术语与用户预期</div><p><strong>用户应能预判三件事：系统现在依据什么理解我，接下来会做什么，我怎样改变它。</strong> 对话可以结束，任务仍可接续。经历可以保留，人也可以改变。用户不需要理解模型上下文、索引或版本库才能行使这些权利。</p>
 <h3>用户如何理解第二灵魂</h3>
-<p>以下是需要通过观察验证的用户预期。系统维护的个人认知模型描述它如何理解用户，用户心智模型描述用户如何理解系统。两者产生偏差时，界面应允许用户用最少步骤查明原因并纠正。</p><div class="scroll9" tabindex="0"><table><thead><tr><th>用户预期</th><th>最易出现的误解</th><th>界面必须提供的线索与控制</th></tr></thead><tbody><tr><td>它知道我在继续哪件事</td><td>聊天还在，工程和任务也一定还在。</td><td>分别显示当前空间、工作对象、上次核验时间和未完成项。恢复前复查对象，允许切换而不丢草稿。</td></tr><tr><td>它记得我的经历</td><td>已保存等于每轮都查过，查过等于采纳。</td><td>将“允许使用”“本轮已查”“回答已引用”分开。可查看原始发言、时间和版本。未能观测时标未知。</td></tr><tr><td>它了解我的变化</td><td>一次偏好会永久定义我。</td><td>以“本次要求”“已确认偏好”“待核实推测”标出作用范围。可只改本次、修改长期偏好或否决推测。</td></tr><tr><td>它能帮我发现盲点</td><td>系统提出异议就会擅自改计划。</td><td>并列支持依据、反例和潜在影响。可继续原方案、比较或稍后处理，只有用户决定才改变目标。</td></tr><tr><td>它按我的方式解释</td><td>简短意味着删去矛盾或风险。</td><td>首层保留结论、关键限制和未解决项。展开可看推导和原件。要求全文时尊重当次指令。</td></tr><tr><td>它替我工作</td><td>回复“已处理”就等于工程已改变。</td><td>建议、已请求、已执行和结果已核验分别呈现。提供产物位置与回执，结果未知时不显示成功。</td></tr><tr><td>我可以收回授权</td><td>关闭记忆会删除资料，或能追回已经发送的内容。</td><td>预览停止访问、归档和清除的不同后果，明确已外发范围与残留，提供干净会话。</td></tr></tbody></table></div><p><b>适配尺度。</b>初次使用者可直接描述目标。熟悉后，系统在已授权的可逆范围内采用适配，提供“为何这样解释”和“本次不用”。当用户主动要求掌握方法时，再提供迁移练习。临时赶时间的行为不能推导出长期偏好。切换 Agent 后说明哪些个人资料可延续、哪些运行状态需要重建。</p><h2 id="302-信息架构">3.02　信息架构</h2>
-<div class="post9"><strong>主责</strong>　交互设计师　 · 　<strong>协作</strong>　产品经理<br><strong>职责</strong>　组织导航与任务入口</div><p>采用稳定导航与任务内快捷操作。用户从对话、空间、记忆或后台提示进入同一任务时，共用任务标识与权限判定。<span id="rev-06" data-change="06"><del class="rv-del">导航负责定位，进入页面不默认重跑任务。</del><ins class="rv-ins">从任一入口打开同一任务时，只定位到原进度，不自动重跑。验收时核对实际安装版本，直接在普通对话中使用已授权的回忆查到原始依据，全程无需切到专用记忆版。隔离体验仅供研发验证。</ins></span></p><p id="rev-24" data-change="24"><ins class="rv-ins"><strong>切换视图。</strong>在同一任务写下未发送的草稿，切到另一种已支持的视图再切回来。草稿、对话上下文、任务进度和权限保持不变。仅由切换引起的模型调用、数据外发和费用增量均为零。</ins></p><div class="scroll9" tabindex="0"><table><thead><tr><th>一级入口</th><th>二级结构</th><th>默认动作与边界</th></tr></thead><tbody><tr><td>首页</td><td>最近工作、等待本人决定、稍后查看</td><td>优先恢复上次任务，展示停点和阻塞原因。空首页可直接开始对话，不强制导入。</td></tr><tr><td>对话</td><td><span id="rev-43" data-change="43" class="cr9"><del class="rv-del">新建、历史、分支、附件</del><ins class="rv-ins">另起对话、历史、分支、附件。历史默认收起，可按标题、原话、日期查找，也可自己命名、固定或取消固定。</ins></span></td><td>输入目标或继续追问。会话可引用多个工作对象，涉及执行时明确当前目标。</td></tr><tr><td>空间</td><td>空间列表、任务、资料、成果</td><td>空间决定业务上下文。教学按班级与课次组织，科研按课题与实验组织。专业页面按 1.08 分期交付。</td></tr><tr><td>第二灵魂</td><td>搜索、时间线、知识关系、个人认知、原始证据</td><td>搜索找已知记录，时间线比较变化，关系图探索关联。三种视图打开同一来源，提供可替代图形的列表。</td></tr><tr><td>设置</td><td>接入方、授权与外发、提醒、数据管理</td><td>显示实际生效范围和例外。更换默认模型不自动转授权限。</td></tr><tr><td>跨页任务中心</td><td>执行中、待确认、已暂停、结果待核、已结束</td><td>由固定状态入口打开。后台联想收进稍后列表，按来源返回原任务，不另建副本。</td></tr></tbody></table></div><h3 id="交互检查清单">导航与返回契约</h3><ul><li>自然语言与点击访问同一对象。教师从对话打开备课表与从课表导航进入时，班级、周次、课次和可用操作应一致。对象不唯一时先辨认。</li><li>搜索默认标出范围。扩大到其他空间需符合授权，结果按来源分组。无结果时保留查询，不把未授权空间的内容暴露在摘要或计数中。</li><li>新建对话、切换空间、更换 Agent 与清空上下文是四种独立动作。切换前保留各自草稿和进行中任务，切回后按当前权限重新核验。</li><li>稳定导航不因低频使用而消失。本人固定布局优先，推荐区可动态排序。调整常用入口先预览并提供恢复默认。</li></ul><h2 id="303-用户旅程">3.03　用户旅程</h2>
+<p>以下是需要通过观察验证的用户预期。系统维护的个人认知模型描述它如何理解用户，用户心智模型描述用户如何理解系统。两者产生偏差时，界面应允许用户用最少步骤查明原因并纠正。</p><div class="scroll9" tabindex="0"><table><thead><tr><th>用户预期</th><th>最易出现的误解</th><th>界面必须提供的线索与控制</th></tr></thead><tbody><tr><td>它知道我在继续哪件事</td><td>聊天还在，工程和任务也一定还在。</td><td>分别显示当前空间、工作对象、上次核验时间和未完成项。恢复前复查对象，允许切换而不丢草稿。</td></tr><tr><td>它记得我的经历</td><td>已保存等于每轮都查过，查过等于采纳。</td><td>将“允许使用”“本轮已查”“回答已引用”分开。可查看原始发言、时间和版本。未能观测时标未知。</td></tr><tr><td>它了解我的变化</td><td>一次偏好会永久定义我。</td><td>以“本次要求”“已确认偏好”“待核实推测”标出作用范围。可只改本次、修改长期偏好或否决推测。</td></tr><tr><td>它能帮我发现盲点</td><td>系统提出异议就会擅自改计划。</td><td>并列支持依据、反例和潜在影响。可继续原方案、比较或稍后处理，只有用户决定才改变目标。</td></tr><tr><td>它按我的方式解释</td><td>简短意味着删去矛盾或风险。</td><td>首层保留结论、关键限制和未解决项。展开可看推导和原件。要求全文时尊重当次指令。</td></tr><tr><td>它替我工作</td><td>回复“已处理”就等于工程已改变。</td><td>建议、已请求、已执行和结果已核验分别呈现。提供产物位置与回执，结果未知时不显示成功。</td></tr><tr><td>我可以收回授权</td><td>关闭记忆会删除资料，或能追回已经发送的内容。</td><td>预览停止访问、归档和清除的不同后果，明确已外发范围与残留，提供干净会话。</td></tr></tbody></table></div><p><b>适配尺度。</b>初次使用者可直接描述目标。熟悉后，系统在已授权的可逆范围内采用适配，提供“为何这样解释”和“本次不用”。当用户主动要求掌握方法时，再提供迁移练习。临时赶时间的行为不能推导出长期偏好。切换 Agent 后说明哪些个人资料可延续、哪些运行状态需要重建。</p>
+<p class="cr11" id="rev-68" data-change="68"><ins class="rv-ins"><strong>我能分清三种声音吗</strong>　“这周先停”是我当时说的。“后来核对过配置”是记录显示的。“你可能受资源限制”是助手的解释。用户要能指出哪句可核实、哪句有待确认，知道自己能修改哪一层。命名、固定或另起对话均不改变资料授权。</ins></p>
+<h2 id="302-信息架构">3.02　信息架构</h2>
+<div class="post9"><strong>主责</strong>　交互设计师　 · 　<strong>协作</strong>　产品经理<br><strong>职责</strong>　组织导航与任务入口</div><p>采用稳定导航与任务内快捷操作。用户从对话、空间、记忆或后台提示进入同一任务时，共用任务标识与权限判定。<span id="rev-06" data-change="06"><del class="rv-del">导航负责定位，进入页面不默认重跑任务。</del><ins class="rv-ins">从任一入口打开同一任务时，只定位到原进度，不自动重跑。验收时核对实际安装版本，直接在普通对话中使用已授权的回忆查到原始依据，全程无需切到专用记忆版。隔离体验仅供研发验证。</ins></span></p><p id="rev-24" data-change="24"><ins class="rv-ins"><strong>切换视图。</strong>在同一任务写下未发送的草稿，切到另一种已支持的视图再切回来。草稿、对话上下文、任务进度和权限保持不变。仅由切换引起的模型调用、数据外发和费用增量均为零。</ins></p><div class="scroll9" tabindex="0"><table><thead><tr><th>一级入口</th><th>二级结构</th><th>默认动作与边界</th></tr></thead><tbody><tr><td>首页</td><td>最近工作、等待本人决定、稍后查看</td><td>优先恢复上次任务，展示停点和阻塞原因。空首页可直接开始对话，不强制导入。</td></tr><tr><td>对话</td><td><span id="rev-43" data-change="43" class="cr9"><del class="rv-del">新建、历史、分支、附件</del><ins class="rv-ins">另起对话、历史、分支、附件。历史默认收起，可按标题、原话、日期查找，也可自己命名、固定或取消固定。</ins></span></td><td>输入目标或继续追问。会话可引用多个工作对象，涉及执行时明确当前目标。</td></tr><tr><td>空间</td><td>空间列表、任务、资料、成果</td><td>空间决定业务上下文。教学按班级与课次组织，科研按课题与实验组织。专业页面按 1.08 分期交付。</td></tr><tr><td>第二灵魂</td><td>搜索、时间线、知识关系、个人认知、原始证据</td><td>搜索找已知记录，时间线比较变化，关系图探索关联。三种视图打开同一来源，提供可替代图形的列表。</td></tr><tr><td>设置</td><td>接入方、授权与外发、提醒、数据管理</td><td>显示实际生效范围和例外。更换默认模型不自动转授权限。</td></tr><tr><td>跨页任务中心</td><td>执行中、待确认、已暂停、结果待核、已结束</td><td>由固定状态入口打开。后台联想收进稍后列表，按来源返回原任务，不另建副本。</td></tr></tbody></table></div><h3 id="交互检查清单">导航与返回契约</h3><ul><li>自然语言与点击访问同一对象。教师从对话打开备课表与从课表导航进入时，班级、周次、课次和可用操作应一致。对象不唯一时先辨认。</li><li>搜索默认标出范围。扩大到其他空间需符合授权，结果按来源分组。无结果时保留查询，不把未授权空间的内容暴露在摘要或计数中。</li><li>新建对话、切换空间、更换 Agent 与清空上下文是四种独立动作。切换前保留各自草稿和进行中任务，切回后按当前权限重新核验。</li><li>稳定导航不因低频使用而消失。本人固定布局优先，推荐区可动态排序。调整常用入口先预览并提供恢复默认。</li></ul>
+<p class="cr11" id="rev-69" data-change="69"><ins class="rv-ins"><strong>从当前判断回到原件</strong>　直接从回答选择“为什么想到这件事”，查看当时原话、后续记录与仍缺的依据。返回原问题时保留输入草稿。若当前只允许使用本次输入，展示当前材料的依据，不要求先开启长期记忆。</ins></p>
+<h2 id="303-用户旅程">3.03　用户旅程</h2>
 <div class="post9"><strong>主责</strong>　用户研究员　 · 　<strong>协作</strong>　行业产品经理<br><strong>职责</strong>　识别旅程断点与恢复路径</div>
 <p id="rev-44" data-change="44" class="cr9"><ins class="rv-ins"><strong>用户旅程 · 两份同名的月相教案。</strong> 以下为验收情境，尚无真人实测结论。<br><b>周一，开始。</b> 老师直接输入“给二班改月相图，先别发”。一班已发布，二班仍是草稿。界面显示班级、当前文件和停点。无需起名；也可以展开历史，命名为“二班定稿”并固定。<br><b>次日，继续。</b> 老师处理了九件其他事后，说“继续改上次那张月相图”，或直接点固定会话。显示接上的原话、对应班级和文件版本，复查权限。若两班都可能，只问一个能区分的问题，允许选“都不是”。没有依据时保留输入，让本人查找或另起对话。进入任务不触发发布。<br><b>中途，旁聊。</b> 临时问另一件事，回到教案时草稿和进度仍在。仅将本人选定的内容带回；接错可撤销关联，停止使用错误上下文，不永久合并历史。<br><b>第十天，核对。</b> 输入“我当时为什么说先别发”，或从历史、时间线、固定会话定位原句。区分本人原话和助手推测；回看后返回当前版本。记忆关闭、文件失效或无权访问时，说明缺什么，不猜测或恢复旧权限。<br><b>离开或迁入。</b> 可另起无关话题，或选择 3.05 的临时对话。保留旧标题、已有固定关系、归档状态和原话定位，旧链接按现有权限打开。重复迁入不得产生重复记录。</ins></p>
-<p>每条旅程跨越一次以上接触。研究时记录用户在哪一刻开始怀疑系统、离开后需要重新解释什么，以及再次进入时哪些依据仍然有效。</p><div class="scroll9" tabindex="0"><table><thead><tr><th>旅程与初始目标</th><th>首次行动与反馈</th><th>关键判断与可恢复分支</th><th>再次进入时的验证</th></tr></thead><tbody><tr><td>首次迁入 · 长期用户</td><td>先预览来源、时间范围与排除项，小范围试查再决定是否导入。</td><td>看到重复记录或缺件时查看样本，选择保留来源或暂缓。中断后按记录对账。</td><td>新会话能定位一条本人决定与所指选项。缺件仍有标记，不要求重复导入。T01、T02</td></tr><tr><td>跨年恢复 · 研究者</td><td>根据模糊时间找出相似课题，先辨认动机，再核实当前工程。</td><td>旧决定与配置不同，展开双方依据。日志缺失时记录待核项，不推断实验结果。</td><td>次日恢复选定课题、已排除路线和待核项，重新检查版本。T03、T04</td></tr><tr><td>跨会话排障 · 开发者</td><td>从原任务进入，核实目录与工具，保留只读限制。</td><td>操作失败时区分权限、工具不可用和路径失效。改选目标后只补做失败项。</td><td>重开后找到真实回执，确认是否需要重试，避免重复执行。UC-006、007</td></tr><tr><td>理解与成长 · 学习者</td><td>选择当前卡点，先看到必要解释，再按需展开完整推导。</td><td>发现系统低估基础时改为本次深入或纠正长期判断，拒绝练习仍可取全文。</td><td>用新例子验证迁移。检查本次选择没有污染长期偏好。T05</td></tr><tr><td>备课与复用 · 教师</td><td>从最近课次进入，确认班级、进度、教材版次，复制成另一班草稿。</td><td>缺图或子问错配时回原页校正。发布前检查学生视图，取消不影响原教案。</td><td>课后修订只作用于目标课次，下一次备课可追溯修订理由。UC-009，后续空间</td></tr><tr><td>日常求助 · 低频用户</td><td>用现象与大致时间定位往事，先看最有区分度的线索。</td><td>历史照片缺失时可以补线索或直接求助，明确区分历史做法和当前建议。</td><td>可从最近记录找回处理步骤并纠正错误关联，无需学习检索术语。UC-003</td></tr><tr><td>授权退出 · 个人用户</td><td>从引用处查明使用原因，再查看受影响的空间和在途动作。</td><td>撤权前展示仍可撤销和无法追回的范围。可放弃操作或开启干净会话。</td><td>重开会话验证旧来源不再返回，共享项只保留独立获准证据。T06、T08</td></tr></tbody></table></div><h2 id="304-页面结构">3.04　页面结构</h2>
-<div class="post9"><strong>主责</strong>　交互设计师　 · 　<strong>协作</strong>　前端工程师<br><strong>职责</strong>　划分页内信息与操作区</div><p><b>首屏首先回答“我正在做什么、结果在哪里、下一步能做什么”。</b> 新用户默认聚焦输入，回访者可直接恢复进行中的任务。长报告先呈现结论、依据和风险，保留目录、全文和原件。核心动作不能只藏在悬停、右键或图标内。</p><div class="scroll9" tabindex="0"><table><thead><tr><th>页面</th><th>首屏信息与主操作</th><th>展开与返回</th><th>窄屏处理</th></tr></thead><tbody><tr><td>首页与最近任务</td><td>一项继续工作入口，显示任务名、空间、停点与时间。<span id="rev-45" data-change="45" class="cr9"><del class="rv-del">另有新对话入口。</del><ins class="rv-ins">首页保留一个清楚的“另起对话”入口，旁边提供“只用本次输入”。可直接输入，无须先选会话。历史默认收起，主动展开后可直达固定对话。</ins></span></td><td>展开待确认和稍后列表，返回时保留筛选和位置。</td><td>先展示待决定项和最近任务，底部固定输入不遮挡内容。</td></tr><tr><td>日常对话</td><td>顶部为对象、接入方与记忆状态。中央为对话、结果与未完成项。底部为草稿、附件、发送或停止。</td><td>右侧按需打开来源或执行详情。关闭时恢复消息锚点、焦点和未发送文本。</td><td>工具与来源转为独立详情页或底部面板。键盘弹出后输入与停止仍可见。</td></tr><tr><td>工作空间</td><td>顶栏显示空间、当前资源与版本。主体为任务和产物，提供打开原对象与比较入口。</td><td>历史快照与当前对象分栏，操作按钮标明目标。任何历史视图默认只读。</td><td>先呈现差异摘要，再按相同字段顺序堆叠。始终可辨认历史与当前。</td></tr><tr><td>记忆与认知</td><td>当前有效内容、适用范围、证据数、最后修订。主动作是查依据或纠正。</td><td>展开本人原话、助手建议、反例和变更影响，确认后显示生效范围。</td><td>用时间序列和列表替代大图拖拽，一步返回发起任务。</td></tr><tr><td>任务中心</td><td>当前阶段、最近成果、阻塞原因与可用动作。</td><td>按阶段展开每次可观测的调用、时间、目标及回执。大量事件可筛选，不默认倾倒日志。</td><td>显示最近事件及关键异常，保留查看完整脱敏事件的入口。</td></tr><tr><td>授权与设置</td><td>接收方、用途、资料范围、有效期和实际状态。</td><td>撤权与删除分开。先预览影响，完成后提供已生效、在途和未处理清单。</td><td>确认页突出接收方与影响，取消始终可见，避免误触危险操作。</td></tr></tbody></table></div><p>桌面建议以工作区为主，侧栏可折叠。证据检查需要更多宽度时先收起非关键导航。多任务切换不自动抢焦点。长文阅读期间的新进展用锚点提示，用户主动跳转后可回到原段落。</p><h2 id="305-交互流程">3.05　交互流程</h2>
+<p>每条旅程跨越一次以上接触。研究时记录用户在哪一刻开始怀疑系统、离开后需要重新解释什么，以及再次进入时哪些依据仍然有效。</p><div class="scroll9" tabindex="0"><table><thead><tr><th>旅程与初始目标</th><th>首次行动与反馈</th><th>关键判断与可恢复分支</th><th>再次进入时的验证</th></tr></thead><tbody><tr><td>首次迁入 · 长期用户</td><td>先预览来源、时间范围与排除项，小范围试查再决定是否导入。</td><td>看到重复记录或缺件时查看样本，选择保留来源或暂缓。中断后按记录对账。</td><td>新会话能定位一条本人决定与所指选项。缺件仍有标记，不要求重复导入。T01、T02</td></tr><tr><td>跨年恢复 · 研究者</td><td>根据模糊时间找出相似课题，先辨认动机，再核实当前工程。</td><td>旧决定与配置不同，展开双方依据。日志缺失时记录待核项，不推断实验结果。</td><td>次日恢复选定课题、已排除路线和待核项，重新检查版本。T03、T04</td></tr><tr><td>跨会话排障 · 开发者</td><td>从原任务进入，核实目录与工具，保留只读限制。</td><td>操作失败时区分权限、工具不可用和路径失效。改选目标后只补做失败项。</td><td>重开后找到真实回执，确认是否需要重试，避免重复执行。UC-006、007</td></tr><tr><td>理解与成长 · 学习者</td><td>选择当前卡点，先看到必要解释，再按需展开完整推导。</td><td>发现系统低估基础时改为本次深入或纠正长期判断，拒绝练习仍可取全文。</td><td>用新例子验证迁移。检查本次选择没有污染长期偏好。T05</td></tr><tr><td>备课与复用 · 教师</td><td>从最近课次进入，确认班级、进度、教材版次，复制成另一班草稿。</td><td>缺图或子问错配时回原页校正。发布前检查学生视图，取消不影响原教案。</td><td>课后修订只作用于目标课次，下一次备课可追溯修订理由。UC-009，后续空间</td></tr><tr><td>日常求助 · 低频用户</td><td>用现象与大致时间定位往事，先看最有区分度的线索。</td><td>历史照片缺失时可以补线索或直接求助，明确区分历史做法和当前建议。</td><td>可从最近记录找回处理步骤并纠正错误关联，无需学习检索术语。UC-003</td></tr><tr><td>授权退出 · 个人用户</td><td>从引用处查明使用原因，再查看受影响的空间和在途动作。</td><td>撤权前展示仍可撤销和无法追回的范围。可放弃操作或开启干净会话。</td><td>重开会话验证旧来源不再返回，共享项只保留独立获准证据。T06、T08</td></tr></tbody></table></div>
+<p class="cr11" id="rev-70" data-change="70"><ins class="rv-ins"><strong>旅程 · 从自我怀疑到自己决定</strong>　以下是虚构情境。<br><b>上月</b>　本人说“这周太忙，先停实验”。后来只留下核对配置的记录。<br><b>今天</b>　本人问“我是不是总半途而废？”在本人允许回忆的情境中，助手答“你那次说的是先停，后来还核对了配置。这些不足以说明你总会放弃。你想看看当时卡在哪里，还是直接继续实验？”若没有历史可用，就从这次困惑谈起，不杜撰过去。<br><b>补充</b>　本人说“当时也在等设备”。可仅当次使用，或预览后把这句话补在当时的记录旁。若拒绝联想，回到实验本身。<br><b>下次</b>　本人重新安排工作，可以先查设备何时到位，再选择准备数据、等设备或结束实验。本人也可以说“我不先查设备，论文截稿更急，先核数据”。此时按本人理由调整计划。月相案例同理，“先别发”证明当时的指令，不能证明叫停原因。</ins></p>
+<h2 id="304-页面结构">3.04　页面结构</h2>
+<div class="post9"><strong>主责</strong>　交互设计师　 · 　<strong>协作</strong>　前端工程师<br><strong>职责</strong>　划分页内信息与操作区</div><p><b>首屏首先回答“我正在做什么、结果在哪里、下一步能做什么”。</b> 新用户默认聚焦输入，回访者可直接恢复进行中的任务。长报告先呈现结论、依据和风险，保留目录、全文和原件。核心动作不能只藏在悬停、右键或图标内。</p><div class="scroll9" tabindex="0"><table><thead><tr><th>页面</th><th>首屏信息与主操作</th><th>展开与返回</th><th>窄屏处理</th></tr></thead><tbody><tr><td>首页与最近任务</td><td>一项继续工作入口，显示任务名、空间、停点与时间。<span id="rev-45" data-change="45" class="cr9"><del class="rv-del">另有新对话入口。</del><ins class="rv-ins">首页保留一个清楚的“另起对话”入口，旁边提供“只用本次输入”。可直接输入，无须先选会话。历史默认收起，主动展开后可直达固定对话。</ins></span></td><td>展开待确认和稍后列表，返回时保留筛选和位置。</td><td>先展示待决定项和最近任务，底部固定输入不遮挡内容。</td></tr><tr><td>日常对话</td><td>顶部为对象、接入方与记忆状态。中央为对话、结果与未完成项。底部为草稿、附件、发送或停止。</td><td>右侧按需打开来源或执行详情。关闭时恢复消息锚点、焦点和未发送文本。</td><td>工具与来源转为独立详情页或底部面板。键盘弹出后输入与停止仍可见。</td></tr><tr><td>工作空间</td><td>顶栏显示空间、当前资源与版本。主体为任务和产物，提供打开原对象与比较入口。</td><td>历史快照与当前对象分栏，操作按钮标明目标。任何历史视图默认只读。</td><td>先呈现差异摘要，再按相同字段顺序堆叠。始终可辨认历史与当前。</td></tr><tr><td>记忆与认知</td><td>当前有效内容、适用范围、证据数、最后修订。主动作是查依据或纠正。</td><td>展开本人原话、助手建议、反例和变更影响，确认后显示生效范围。</td><td>用时间序列和列表替代大图拖拽，一步返回发起任务。</td></tr><tr><td>任务中心</td><td>当前阶段、最近成果、阻塞原因与可用动作。</td><td>按阶段展开每次可观测的调用、时间、目标及回执。大量事件可筛选，不默认倾倒日志。</td><td>显示最近事件及关键异常，保留查看完整脱敏事件的入口。</td></tr><tr><td>授权与设置</td><td>接收方、用途、资料范围、有效期和实际状态。</td><td>撤权与删除分开。先预览影响，完成后提供已生效、在途和未处理清单。</td><td>确认页突出接收方与影响，取消始终可见，避免误触危险操作。</td></tr></tbody></table></div><p>桌面建议以工作区为主，侧栏可折叠。证据检查需要更多宽度时先收起非关键导航。多任务切换不自动抢焦点。长文阅读期间的新进展用锚点提示，用户主动跳转后可回到原段落。</p>
+<p class="cr11" id="rev-71" data-change="71"><ins class="rv-ins"><strong>首屏先给判断，展开才看细节</strong>　回答旁只保留“为什么这样说”和“补充当时的情况”，并能直接回到任务。展开后按时间列本人原话和后续行动，缺少训练回执就明说。发送前可见本轮历史读取、长期写入和聊天保存的实际选择，窄屏也能从正文进入。</ins></p>
+<h2 id="305-交互流程">3.05　交互流程</h2>
 <div class="post9"><strong>主责</strong>　交互设计师　 · 　<strong>协作</strong>　AI产品经理<br><strong>职责</strong>　定义任务与确认流程</div>
 <p id="rev-46" data-change="46" class="cr9"><ins class="rv-ins"><strong>发送前选择资料范围。</strong> “另起对话”开启独立工作上下文，保留旧草稿与任务，不自动关闭获准回忆。“只用本次输入”不带入旧对话和历史记忆。另有“不写长期记忆”和“不保存对话记录”。三项可单独选择，临时对话可一键全关。仅说“不要记”而意图不明时，先列明三项并请本人确认，不擅自决定。<br>发送前显示本次实际选择。不能确认接入方、原生线程或本机满足要求时，在外发前停下，指出无法满足的条件，允许改选或取消。关闭保存不删除旧记录；关闭窗口不等于清除已发送的数据。</ins></p>
-<p id="rev-25" data-change="25"><ins class="rv-ins"><strong>旁聊与改问。</strong>在主对话旁临时追问，内容留在独立分支。只有本人选中并带回的片段才在主对话建立引用，保留来源和分支。修改旧问题时另开分支，原回答可回看，既有通知和收费动作不得随之重放。</ins></p><div class="scroll9" tabindex="0"><table><thead><tr><th>触发与目标</th><th>正常路径</th><th>需要用户判断的节点</th><th>退出或恢复</th></tr></thead><tbody><tr><td>普通请求与回忆</td><td>识别目标 → 复用获准快照 → 按需回查 → 交付分项结果。</td><td>候选难以区分时只问能排除歧义的问题。需要扩大授权时明示原因。</td><td>不授权则完成其余部分，保持输入和已核实结果。</td></tr><tr><td>发现旧决定冲突</td><td>展示两条带版本的依据 → 解释影响 → 提供只读核查。</td><td>涉及旧禁令时可选保留、仅本次例外或申请长期变更。长期修改另行确认。</td><td>取消后原限制生效。只读核查不会顺带切分支、改配置或训练。</td></tr><tr><td>纠正个人认知</td><td>从回答进入依据 → 选中错误项 → 查看修正前后与派生影响。</td><td>选择本次、当前空间或长期。候选推测可直接否决。</td><td>并发变化先比较版本。已保存但待同步时明示差异，撤销以新版本记录。</td></tr><tr><td>主动联想</td><td>后台仅在授权内准备 → 核验关联价值和时机 → 轻提示来源。</td><td>现在看、稍后、忽略或关闭此类提示。专注时非紧急线索不弹窗。</td><td>稍后从任务中心取回，打开前复核权限。忽略不等于否认历史事实。</td></tr><tr><td>更换 Agent</td><td>展示可恢复内容和能力差异 → 核对接收方及目的 → 按允许范围接续。</td><td>允许本次范围、以空上下文继续或取消。授权前不得预发摘要。</td><td>取消后原会话保持，切换失败不得静默改用其他服务。</td></tr><tr><td>长任务追加条件</td><td>展示已完成动作 → 识别新条件影响 → 更新剩余计划。</td><td>已有副作用不可撤销时先说明，存在重复执行风险时等待决定。</td><td>暂停保留检查点，恢复先对账，重试仅针对已确定失败的动作。</td></tr></tbody></table></div><h2 id="306-交互状态">3.06　交互状态</h2>
-<div class="post9"><strong>主责</strong>　交互设计师　 · 　<strong>协作</strong>　前端工程师<br><strong>职责</strong>　定义等待、取消和错误状态</div><p>任务执行、记忆访问和资产保存各有独立状态。记忆已开启不代表已命中，回答已完成不代表版本已同步。仅根据可观察事件更新呈现，不能由模型回复猜测后台状态。</p><p id="rev-26" data-change="26"><ins class="rv-ins"><strong>消息回执。</strong>一条补充消息分别显示已排队、已送达、回答者已读取或已撤回。只有能核实读取时才显示已读。测试补充仍在途中时点击停止，分别核对消息是否被读、撤回是否生效、任务是否已停，缺回执的项目显示待核对。</ins></p><div class="scroll9" tabindex="0"><table><thead><tr><th>状态与触发</th><th>用户可见反馈</th><th>允许操作与退出条件</th></tr></thead><tbody><tr><td>未开始／空记录</td><td>区分首次使用、筛选为空、无权限。</td><td>新建、清除筛选或查看权限。不得用空白页面掩盖故障。</td></tr><tr><td>执行中／无新进展</td><td>显示阶段、最后事件与已用时间，未知进度不报伪百分比。</td><td>查看详情、追加条件、请求停止。持续无进展时可补线索或结束。</td></tr><tr><td>待辨认／待授权</td><td>列出候选差异或所需最小范围及接收方。</td><td>选择、拒绝或返回。拒绝不循环弹窗，仅暂停依赖项。</td></tr><tr><td>未查询／无命中</td><td>分别显示本轮未发起与已查范围内无结果。</td><td>查依据、换词、扩大可用范围或补充资料。无命中不等于历史不存在。</td></tr><tr><td>服务不可用</td><td>保留输入，标明个人历史暂不可读。</td><td>依赖历史时推荐等待，独立任务可选普通模式。必须由本人决定。</td></tr><tr><td>部分完成／证据冲突</td><td>分项显示已核验、矛盾、受阻和未知。</td><td>打开证据、补做缺项或保留待办。未知不得自动变为已完成。</td></tr><tr><td>暂停中／已暂停／取消中</td><td>显示最后安全停点与可能仍在执行的动作。</td><td>收到回执后才显示已停。取消不自动撤销已完成的外部操作。</td></tr><tr><td>回执未知／中断恢复</td><td>显示最后确定动作和可能重复的风险。</td><td>先对账再重试。确认成功则复用，无法确认则保持待核。</td></tr><tr><td>已保存／同步失败</td><td>主记录与时间线状态分列，提供本次操作标识。</td><td>只重试同步，不重复创建主记录。成功后更新同一条状态。</td></tr><tr><td>切换空间／迟到响应</td><td>旧结果仅归原任务，当前页面不插入旧内容。</td><td>按任务、空间及版本验证，撤权后隐藏失效来源。</td></tr><tr><td>已核验完成</td><td>展示产物、来源、未发生的受限操作与剩余建议。</td><td>打开产物、返回任务或追问。必要复核缺失时不得展示全部通过。</td></tr></tbody></table></div><h2 id="307-低保真原型">3.07　低保真原型</h2>
+<p id="rev-25" data-change="25"><ins class="rv-ins"><strong>旁聊与改问。</strong>在主对话旁临时追问，内容留在独立分支。只有本人选中并带回的片段才在主对话建立引用，保留来源和分支。修改旧问题时另开分支，原回答可回看，既有通知和收费动作不得随之重放。</ins></p><div class="scroll9" tabindex="0"><table><thead><tr><th>触发与目标</th><th>正常路径</th><th>需要用户判断的节点</th><th>退出或恢复</th></tr></thead><tbody><tr><td>普通请求与回忆</td><td>识别目标 → 复用获准快照 → 按需回查 → 交付分项结果。</td><td>候选难以区分时只问能排除歧义的问题。需要扩大授权时明示原因。</td><td>不授权则完成其余部分，保持输入和已核实结果。</td></tr><tr><td>发现旧决定冲突</td><td>展示两条带版本的依据 → 解释影响 → 提供只读核查。</td><td>涉及旧禁令时可选保留、仅本次例外或申请长期变更。长期修改另行确认。</td><td>取消后原限制生效。只读核查不会顺带切分支、改配置或训练。</td></tr><tr><td>纠正个人认知</td><td>从回答进入依据 → 选中错误项 → 查看修正前后与派生影响。</td><td>选择本次、当前空间或长期。候选推测可直接否决。</td><td>并发变化先比较版本。已保存但待同步时明示差异，撤销以新版本记录。</td></tr><tr><td>主动联想</td><td>后台仅在授权内准备 → 核验关联价值和时机 → 轻提示来源。</td><td>现在看、稍后、忽略或关闭此类提示。专注时非紧急线索不弹窗。</td><td>稍后从任务中心取回，打开前复核权限。忽略不等于否认历史事实。</td></tr><tr><td>更换 Agent</td><td>展示可恢复内容和能力差异 → 核对接收方及目的 → 按允许范围接续。</td><td>允许本次范围、以空上下文继续或取消。授权前不得预发摘要。</td><td>取消后原会话保持，<span class="priorVision">切换失败不得静默改用其他服务。</span><span class="cr11"><del class="rv-del">切换失败不得静默改用其他服务。</del><ins class="rv-ins">切换失败时报告原因，不自动改用其他服务。</ins></span></td></tr><tr><td>长任务追加条件</td><td>展示已完成动作 → 识别新条件影响 → 更新剩余计划。</td><td>已有副作用不可撤销时先说明，存在重复执行风险时等待决定。</td><td>暂停保留检查点，恢复先对账，重试仅针对已确定失败的动作。</td></tr></tbody></table></div>
+<p class="cr11" id="rev-72" data-change="72"><ins class="rv-ins"><strong>给旧经历加一句新说明</strong>　先展示“只补充上月这次暂停，保留原话，不推广到其他经历”。选择仅本次即可继续；选择长期补充则展示将写入的文字、涉及哪件事、以后何时可用，确认后才保存。取消不改原记录；本人明确否决旧推断时，预览哪些摘要引用过它，获准后标明失效并复查派生认识，原始经历不改写。范围见 6.04、6.10。</ins></p>
+<h2 id="306-交互状态">3.06　交互状态</h2>
+<div class="post9"><strong>主责</strong>　交互设计师　 · 　<strong>协作</strong>　前端工程师<br><strong>职责</strong>　定义等待、取消和错误状态</div><p>任务执行、记忆访问和资产保存各有独立状态。记忆已开启不代表已命中，回答已完成不代表版本已同步。仅根据可观察事件更新呈现，不能由模型回复猜测后台状态。</p><p id="rev-26" data-change="26"><ins class="rv-ins"><strong>消息回执。</strong>一条补充消息分别显示已排队、已送达、回答者已读取或已撤回。只有能核实读取时才显示已读。测试补充仍在途中时点击停止，分别核对消息是否被读、撤回是否生效、任务是否已停，缺回执的项目显示待核对。</ins></p><div class="scroll9" tabindex="0"><table><thead><tr><th>状态与触发</th><th>用户可见反馈</th><th>允许操作与退出条件</th></tr></thead><tbody><tr><td>未开始／空记录</td><td>区分首次使用、筛选为空、无权限。</td><td>新建、清除筛选或查看权限。不得用空白页面掩盖故障。</td></tr><tr><td>执行中／无新进展</td><td>显示阶段、最后事件与已用时间，未知进度不报伪百分比。</td><td>查看详情、追加条件、请求停止。持续无进展时可补线索或结束。</td></tr><tr><td>待辨认／待授权</td><td>列出候选差异或所需最小范围及接收方。</td><td>选择、拒绝或返回。拒绝不循环弹窗，仅暂停依赖项。</td></tr><tr><td>未查询／无命中</td><td>分别显示本轮未发起与已查范围内无结果。</td><td>查依据、换词、扩大可用范围或补充资料。无命中不等于历史不存在。</td></tr><tr><td>服务不可用</td><td>保留输入，标明个人历史暂不可读。</td><td>依赖历史时推荐等待，<span class="priorVision">独立任务可选普通模式。必须由本人决定。</span><span class="cr11"><del class="rv-del">独立任务可选普通模式。必须由本人决定。</del><ins class="rv-ins">独立任务由本人选择是否让原 Agent 仅用当前资料继续。</ins></span></td></tr><tr><td>部分完成／证据冲突</td><td>分项显示已核验、矛盾、受阻和未知。</td><td>打开证据、补做缺项或保留待办。未知不得自动变为已完成。</td></tr><tr><td>暂停中／已暂停／取消中</td><td>显示最后安全停点与可能仍在执行的动作。</td><td>收到回执后才显示已停。取消不自动撤销已完成的外部操作。</td></tr><tr><td>回执未知／中断恢复</td><td>显示最后确定动作和可能重复的风险。</td><td>先对账再重试。确认成功则复用，无法确认则保持待核。</td></tr><tr><td>已保存／同步失败</td><td>主记录与时间线状态分列，提供本次操作标识。</td><td>只重试同步，不重复创建主记录。成功后更新同一条状态。</td></tr><tr><td>切换空间／迟到响应</td><td>旧结果仅归原任务，当前页面不插入旧内容。</td><td>按任务、空间及版本验证，撤权后隐藏失效来源。</td></tr><tr><td>已核验完成</td><td>展示产物、来源、未发生的受限操作与剩余建议。</td><td>打开产物、返回任务或追问。必要复核缺失时不得展示全部通过。</td></tr></tbody></table></div>
+<p class="cr11" id="rev-73" data-change="73"><ins class="rv-ins"><strong>对话继续，保存另报结果</strong>　仅本次采用时显示“这次按你的补充理解”。提交后未收到结果，显示“保存结果待核对”，不重复提交。明确失败时保留可编辑内容，允许放弃。指定 Agent 失败时说明哪步中断，不自动换服务；停止和补充消息同时到达时，未收到读取证据就显示“是否已读未知”。</ins></p>
+<h2 id="307-低保真原型">3.07　低保真原型</h2>
 <div class="post9"><strong>主责</strong>　交互设计师　 · 　<strong>协作</strong>　用户研究员<br><strong>职责</strong>　用线框验证任务路径</div><p>原型任务 LF-01 对应 UC-002、T03、AC6-6 和 AC6-7。使用隔离样本 A17（实验决定）与 B09（文献目录）。测试目标是用户能否在不修改工程的条件下识别正确项目、区分依据并保留未解决项。方框代表信息层级，编号表示交互顺序。</p>
 <div class="lf9"><section><b>01　任务定位</b><div>研究资料　/　两个候选</div><div>A17　输入通道对照<br>含决定、配置</div><div>B09　文献索引<br>仅含文献</div><div>选择并核对　·　返回</div></section><section><b>02　差异核对</b><div>对象 A17　·　只读</div><div>历史决定　1 通道<br>查看发言与时间</div><div>当前配置　4 通道<br>查看路径与版本</div><div>运行结果　缺日志</div></section><section><b>03　中断与恢复</b><div>已核实　2 项</div><div>待核　训练结果</div><div>保留停点　·　离开</div><div>恢复后复查当前版本<br>从待核项继续</div></section></div>
-<p><b>分支测试。</b>选 B09 时说明缺少实验资料并保留返回路径。A17 拒绝工程读取时只能显示已获准历史。对照版本依次呈现时间记录与并列证据，保持文字、样本和授权一致，测量第一次正确辨认与误判次数。</p><h2 id="308-高保真原型">3.08　高保真原型</h2>
+<p><b>分支测试。</b>选 B09 时说明缺少实验资料并保留返回路径。A17 拒绝工程读取时只能显示已获准历史。对照版本依次呈现时间记录与并列证据，保持文字、样本和授权一致，测量第一次正确辨认与误判次数。</p>
+<p class="cr11" id="rev-74" data-change="74"><ins class="rv-ins"><strong>LF-02 · 一次暂停的四个画面</strong>　① 今天的疑问和简短回应 → ② 展开原话、后来行动和缺件 → ③ 补充原因，选择本次使用或确认长期保留 → ④ 回访比对。也可以在第一步拒绝联想，直接回到实验。在第三步取消，回到原回答。</ins></p>
+<h2 id="308-高保真原型">3.08　高保真原型</h2>
 <div class="post9"><strong>主责</strong>　界面设计师　 · 　<strong>协作</strong>　前端工程师<br><strong>职责</strong>　交付可操作视觉原型</div><p>交互样机 HF-01　·　科研接续与证据核对。下方使用本地模拟数据，可选择项目、打开依据、切换异常、暂存任务和恢复。所有变更仅在本页有效，不连接真实工程。浏览器禁用脚本时显示静态首屏。</p>
 <div id="demo9">
 <div class="dh"><strong>◈　SoulSync</strong><span>科研空间　/　证据核对</span><small>只读演示</small></div>
@@ -937,7 +997,7 @@ let html='<small>'+(project==='a'?'A17　/　输入通道对照':'B09　/　文�
 if(project==='b')html+='<div class="title9">此处只有文献目录</div><p>没有匹配的实验配置。可返回候选课题。</p>'+btn('a','返回通道对照')
 else if(off&&!ordinary)html+='<div class="title9">个人历史暂时不可用</div><p>核对旧决定需要记忆服务，建议等待恢复。也可以只检查当前配置。</p>'+btn('retry','模拟恢复并重试')+btn('ordinary','仅查看当前配置')
 else{
-let title=locked?'当前工程尚未授权':missing?'当前范围未找到决定':off?'普通模式 · 未读取记忆':'计划与配置存在差异'
+let title=locked?'当前工程尚未授权':missing?'当前范围未找到决定':off?'仅用当前资料 · 未读取记忆':'计划与配置存在差异'
 html+='<div class="title9">'+title+'</div><div class="pair9"><div>历史决定'+(missing||off?'<strong>未核实</strong>'+(off?'未查询个人资料':btn('expand','扩大到获准历史')):'<strong>1 通道</strong>先建立单通道基线<details><summary>查看发言依据</summary>记录 17 · 助手建议四通道。<br>记录 18 · 本人决定先做单通道，四通道留作对照。<br>2022-06-14 · 分支 A</details>')+'</div><div>当前配置'+(locked?'<strong>不可读取</strong>'+btn('grant','模拟仅本次授权'):'<strong>4 通道</strong>配置值不能证明运行结果<details><summary>查看文件依据</summary>A17/config.yaml<br>input_channels = 4<br>工作副本 r4 · 模拟只读</details>')+'</div></div>'
 html+='<div class="warn9"><b>训练结果 · 未核实</b><br>'+(locked?'缺少读取权限，无法判断日志是否存在。':'未附运行日志。核对分支与运行记录后再作判断。')+'</div>'
 if(!off&&!locked&&!missing)html+='<details><summary>执行记录 · 本轮未修改工程</summary>记忆查询 → 已引用记录 18<br>配置读取 → 已返回 r4<br>运行记录 → 未找到<br>未启动训练</details>'
@@ -945,7 +1005,7 @@ html+='<div class="actions9">'+btn('save','暂存并离开')+btn('queue',queued?
 }
 out.innerHTML=html;msg.textContent=note
 }
-sel.onchange=()=>{root.dataset.once='no';ordinary=false;project='a';render('已按新情境重新核验。')}
+sel.onchange=()=>{root.dataset.once='no';ordinary=false;project='a';render('已切换模拟情境，未访问真实工程。')}
 root.onclick=e=>{
 const k=e.target.dataset.k;if(!k)return
 let note=''
@@ -954,8 +1014,8 @@ if(k==='reset'){saved=null;queued=false;ordinary=false;project='a';sel.selectedI
 if(['grant','retry','expand'].includes(k)){sel.selectedIndex=0;ordinary=false;note='模拟核验完成，仅更新本页。'}
 if(k==='ordinary')ordinary=true
 if(k==='queue'){queued=!queued;note=queued?'已放入任务中心。':'已移出稍后列表。'}
-if(k==='save'){saved='a';project='b';ordinary=false;note='已暂存 A17。可从任务中心恢复停点。'}
-if(k==='resume'){project=saved;ordinary=false;note='已恢复 A17，按当前权限重新核验，未重跑实验。'}
+if(k==='save'){saved='a';project='b';ordinary=false;note='本页已暂存 A17 项目标识，可从任务中心重新打开项目。'}
+if(k==='resume'){project=saved;ordinary=false;note='已重新打开 A17 模拟项目，未重跑实验。'}
 if(k==='later'){if(!queued){msg.textContent='暂无稍后事项。';return}project='a';ordinary=false;note='稍后事项 · 核对 A17 运行记录。'}
 if(k!=='grant'&&sel.selectedIndex===0&&root.dataset.once==='yes'&&['a','b','save','resume','later'].includes(k))sel.selectedIndex=1
 if(k==='grant')root.dataset.once='yes'
@@ -965,8 +1025,65 @@ if(!root.contains(e.target)){out.tabIndex=-1;out.focus({preventScroll:true})}
 }
 render()
 })()
-</script><h2 id="309-设计系统">3.09　设计系统</h2>
-<div class="post9"><strong>主责</strong>　设计系统负责人　 · 　<strong>协作</strong>　前端工程师<br><strong>职责</strong>　维护组件规范与一致性</div><p>首版视觉规范为评审建议。优先确保长时间阅读不丢位置，关键事实可比较，错误容易恢复。各空间共用组件和语义，业务差异通过内容与动作体现。</p><p id="rev-27" data-change="27"><ins class="rv-ins"><strong>旧入口的去向。</strong>把历史清单中的 182 个入口按实际功能归并，逐项说明保留、转到哪里或暂不可用。用旧链接检查原有资料能否找到、权限是否一致。只做对照，不据此删除入口，也不把入口数当成 21 项功能的完成度。</ins></p><p id="rev-39" data-change="39"><ins class="rv-ins"><strong>待评 · 首页布局。</strong>对照两种布局，一种完全固定，另一种只更新推荐区。常用入口和本人固定的位置都不移动。允许预览并一键还原。观察用户找回原任务的用时、误点和求助情况，再决定 K29 默认布局。</ins></p><div class="scroll9" tabindex="0"><table><thead><tr><th>设计变量与组件</th><th>候选规格</th><th>用户可感知的约束</th></tr></thead><tbody><tr><td>层级与排版</td><td>正文 16 px、辅助 14 px、任务标题 22 px、比较值 26 px。中文正文行高 1.7，长文每行约 32～42 字。</td><td>放大后允许换行，数字带单位，代码与路径可复制。不能截掉版本号或否定词。</td></tr><tr><td>色彩语义</td><td>正文 #16354B，主操作 #09675D，工作背景 #F3F6F9，待核 #754509，失败 #992D33，焦点 #245AB2。</td><td>状态同时使用名称与形状。待核不渲染为错误，建议不渲染为已执行。正文对比度目标至少 4.5∶1。</td></tr><tr><td>布局与操作</td><td>间距 4、8、12、16、24、32 px。触控区目标至少 44 × 44 px。样机工作区宽度不超过 680 px 时堆叠。</td><td>保留标题和操作对象，避免必须左右滑动比较关键结论。字体增大后按可用宽度重排。</td></tr><tr><td>证据卡与引用</td><td>对象、证据类型、有效时间、出处、状态、查看依据；多来源区分本人、助手与外部记录。</td><td>可直接返回原消息，来源失效时保留缺口说明。用户确认与模型置信度不得混用。</td></tr><tr><td>任务条与回执</td><td>任务名、当前阶段、最近事件、异常、停止或恢复。</td><td>进度更新不抢焦点，读屏只播报关键变化。重复点击不应重复执行有副作用的动作。</td></tr><tr><td>按钮与确认层</td><td>每个操作区突出一个主要动作。危险动作写出对象与影响，取消入口可见。</td><td>键盘顺序与阅读顺序一致。弹窗焦点留在内部，退出后返回触发点。禁用时给出原因。</td></tr><tr><td>通知与个性化</td><td>可恢复提示进入稍后列表，需决定的冲突留在任务内。支持减少动效、固定布局和关闭适配。</td><td>不以消失的短提示承载唯一结果。更新后保留草稿、滚动位置与手动选择。</td></tr></tbody></table></div><p><b>交付检查。</b>组件库须提供默认、聚焦、禁用、处理中、失败及恢复样例。开发者用相同样本对照各空间，QA 检查键盘路径、读屏名称、缩放、长文本、低速和异常状态。颜色与断点统一引用设计变量，局部例外须记录原因并复测。</p><h2 id="310-可用性测试">3.10　可用性测试</h2>
+</script>
+<p class="cr11" id="rev-75" data-change="75"><ins class="rv-ins"><strong>HF-02 · 重新理解一次暂停</strong>　先比较只看原话与结合反例的回答，再试否决旧推测。用同一份虚构材料分别试“仅本次采用”和“确认长期补充”，再模拟回访。观察两次回答的差异。仅在页面模拟，不能据此判定持久化、授权、撤权、重新授权、故障恢复或跨 Agent 检索已通过。</ins></p><div class="cr11"><section id="soul-demo" aria-label="HF-02 模拟对话">
+<div class="sd-bar">模拟对话　·　刷新即清空 <button data-sd="reset">重置</button></div>
+<label>对照方式　<select data-sd="mode"><option value="reason">原话与反例</option><option value="raw">只找回原话</option></select></label><p>切换方式会重置本页示例。假定本人允许查阅本例资料。</p><p class="sd-me">我是不是总半途而废？</p>
+<div aria-live="polite" aria-atomic="true"><p data-sd="reply"></p><strong data-sd="status"></strong></div>
+<div data-sd="choices"><button data-sd="why" aria-controls="sd-proof" aria-expanded="false">为什么这样说？</button><button data-sd="correct">补充当时的情况</button><button data-sd="reject">否决旧推测</button><button data-sd="decline">这次不联想，直接继续</button></div>
+<div id="sd-proof" hidden><p><b>本人原话 · 上月</b>　“这周太忙，先停实验。”</p><p><b>后来记录</b>　核对过实验配置。没有训练回执。</p><p><b>助手推测</b>　核对配置可能说明你还在关注这件事。不能证明训练完成，也不能证明你总会放弃。</p><p data-sd="addition"></p></div>
+<fieldset data-sd="rejecting" hidden><legend>否决一条模拟的旧推测</legend><p>旧推测为“遇到困难就会放弃”。模拟确认后，将它标为失效，不再用它解释这次经历。保留上月原话；引用该推测的实验摘要也应复查。</p><button data-sd="deny">确认否决</button><button data-sd="abort">返回</button></fieldset>
+<fieldset data-sd="editor" hidden><legend>补充上月这一次暂停</legend><p>“当时也在等设备。”</p><button data-sd="once">仅本次采用</button><button data-sd="preview">预览长期补充</button><button data-sd="cancel">取消</button></fieldset>
+<fieldset data-sd="confirm" hidden><legend>确认补充范围</legend><p>把“当时也在等设备”记作今天对上月实验的补充。下次获准查这件事时可见。原话不变，不形成性格标签。</p><button data-sd="save">确认长期补充</button><button data-sd="back">返回选择</button></fieldset>
+<button data-sd="visit">模拟下次回访</button>
+</section>
+<script>
+(()=>{
+ const root=document.getElementById('soul-demo'), el=k=>root.querySelector('[data-sd="'+k+'"]'), proof=root.querySelector('#sd-proof')
+ let saved=false,denied=false
+ function panels(k){
+ for(const p of ['choices','editor','confirm','rejecting'])el(p).hidden=p!==k
+ el('visit').disabled=['editor','confirm','rejecting','visit'].includes(k)
+ }
+ function evidence(show){
+ proof.hidden=!show
+ el('why').setAttribute('aria-expanded',String(show))
+ el('why').textContent=show?'收起依据':'为什么这样说？'
+ }
+ function say(text,status='',note=''){
+ el('reply').textContent=text;el('status').textContent=status;el('addition').textContent=note
+ }
+ function reset(){
+ saved=false;denied=false;evidence(false)
+ if(el('mode').value==='raw'){panels('visit');say('上月你说：“这周太忙，先停实验。”','仅呈现原话。');return}
+ panels('choices')
+ say('上月你说要暂停实验，后来又回来核对了配置。凭这些，我没法断定你总是放弃。要一起看看这次卡在哪里吗？')
+ }
+ function finish(keep){
+ saved=keep;panels('done');evidence(true)
+ say('明白了，当时既忙，也在等设备。下次安排实验时，可以先看哪些准备不需要设备。',keep?'已模拟保存补充，原话不变。':'仅用于本次，回访时不再带入。',(keep?'本人补充':'仅本次')+' · 当时也在等设备。')
+ el('visit').focus()
+ }
+ el('mode').onchange=reset
+ const actions={reset:()=>{el('mode').value='reason';reset()},
+ reject:()=>{panels('rejecting');el('deny').focus()},
+ abort:()=>{panels('choices');el('reject').focus()},
+ deny:()=>{denied=true;panels('done');evidence(false);say('已模拟否决旧推测。保留当时的原话，不把暂停当成性格。','关联摘要待复查。');el('visit').focus()},
+ why:()=>evidence(proof.hidden),
+ correct:()=>{panels('editor');el('once').focus()},cancel:()=>{panels('choices');el('correct').focus()},
+ preview:()=>{panels('confirm');el('save').focus()},back:()=>{panels('editor');el('preview').focus()},
+ once:()=>finish(false),save:()=>finish(true),
+ decline:()=>{evidence(false);panels('done');say('好，先处理眼前的实验。你想从哪一步开始？','本次停止联想，原有记录不变。');el('visit').focus()},
+ visit:()=>{panels('visit');evidence(true);if(denied){say('模拟回访 · 那次暂停能说明什么？','上月你说那周很忙，后来核对过配置。仅凭这些无法判断长期习惯。','已否决的推测不作为本次判断依据。');el('reset').focus({preventScroll:true});return}
+ say('模拟回访 · 在允许查阅原记录时问“上次为什么暂停？”',saved?'当时工作忙。你后来补充，当时也在等设备。训练结果仍未知。':'原话只提到这周太忙。其他原因没有已保存的依据，训练结果仍未知。',saved?'本人补充 · 当时也在等设备。':'');el('reset').focus({preventScroll:true})}}
+ root.addEventListener('click',e=>{const b=e.target.closest('button[data-sd]');if(b)actions[b.dataset.sd]?.()})
+ reset()
+})()
+</script></div>
+<h2 id="309-设计系统">3.09　设计系统</h2>
+<div class="post9"><strong>主责</strong>　设计系统负责人　 · 　<strong>协作</strong>　前端工程师<br><strong>职责</strong>　维护组件规范与一致性</div><p>首版视觉规范为评审建议。优先确保长时间阅读不丢位置，关键事实可比较，错误容易恢复。各空间共用组件和语义，业务差异通过内容与动作体现。</p><p id="rev-27" data-change="27"><ins class="rv-ins"><strong>旧入口的去向。</strong>把历史清单中的 182 个入口按实际功能归并，逐项说明保留、转到哪里或暂不可用。用旧链接检查原有资料能否找到、权限是否一致。只做对照，不据此删除入口，也不把入口数当成 21 项功能的完成度。</ins></p><p id="rev-39" data-change="39"><ins class="rv-ins"><strong>待评 · 首页布局。</strong>对照两种布局，一种完全固定，另一种只更新推荐区。常用入口和本人固定的位置都不移动。允许预览并一键还原。观察用户找回原任务的用时、误点和求助情况，再决定 K29 默认布局。</ins></p><div class="scroll9" tabindex="0"><table><thead><tr><th>设计变量与组件</th><th>候选规格</th><th>用户可感知的约束</th></tr></thead><tbody><tr><td>层级与排版</td><td>正文 16 px、辅助 14 px、任务标题 22 px、比较值 26 px。中文正文行高 1.7，长文每行约 32～42 字。</td><td>放大后允许换行，数字带单位，代码与路径可复制。不能截掉版本号或否定词。</td></tr><tr><td>色彩语义</td><td>正文 #16354B，主操作 #09675D，工作背景 #F3F6F9，待核 #754509，失败 #992D33，焦点 #245AB2。</td><td>状态同时使用名称与形状。待核不渲染为错误，建议不渲染为已执行。正文对比度目标至少 4.5∶1。</td></tr><tr><td>布局与操作</td><td>间距 4、8、12、16、24、32 px。触控区目标至少 44 × 44 px。样机工作区宽度不超过 680 px 时堆叠。</td><td>保留标题和操作对象，避免必须左右滑动比较关键结论。字体增大后按可用宽度重排。</td></tr><tr><td>证据卡与引用</td><td>对象、证据类型、有效时间、出处、状态、查看依据；多来源区分本人、助手与外部记录。</td><td>可直接返回原消息，来源失效时保留缺口说明。用户确认与模型置信度不得混用。</td></tr><tr><td>任务条与回执</td><td>任务名、当前阶段、最近事件、异常、停止或恢复。</td><td>进度更新不抢焦点，读屏只播报关键变化。重复点击不应重复执行有副作用的动作。</td></tr><tr><td>按钮与确认层</td><td>每个操作区突出一个主要动作。危险动作写出对象与影响，取消入口可见。</td><td>键盘顺序与阅读顺序一致。弹窗焦点留在内部，退出后返回触发点。禁用时给出原因。</td></tr><tr><td>通知与个性化</td><td>可恢复提示进入稍后列表，需决定的冲突留在任务内。支持减少动效、固定布局和关闭适配。</td><td>不以消失的短提示承载唯一结果。更新后保留草稿、滚动位置与手动选择。</td></tr></tbody></table></div><p><b>交付检查。</b>组件库须提供默认、聚焦、禁用、处理中、失败及恢复样例。开发者用相同样本对照各空间，QA 检查键盘路径、读屏名称、缩放、长文本、低速和异常状态。颜色与断点统一引用设计变量，局部例外须记录原因并复测。</p>
+<p class="cr11" id="rev-76" data-change="76"><ins class="rv-ins"><strong>证据标签与动作名称</strong>　用“本人原话”“后来记录”“助手推测”“本人补充”和“仍未知”标明来源。文字可朗读，不靠颜色区分。展开后能用键盘返回，保存结果变化要能被读屏软件报告。把“仅本次采用”和“确认长期补充”分开命名。</ins></p>
+<h2 id="310-可用性测试">3.10　可用性测试</h2>
 <div class="post9"><strong>主责</strong>　用户研究员　 · 　<strong>协作</strong>　独立QA<br><strong>职责</strong>　主持任务测试与复测</div><p><strong>检验目标</strong>　用户能否独立完成任务、正确判断系统行为，并在失败后恢复控制。以下为测试计划，尚无真人样本结果。HF-01 可验证核对、授权及恢复动作；导入、真实外发、工程副作用和跨重启持久性需在受控构建中另测。</p>
 <h3>参与者与执行方法</h3>
 <ol><li>按真实任务筛选科研人员、开发者、教师、自主学习者和低频用户。建议每轮优先选择两个关键群体，每组 5～8 人做探索性测试，记录设备、AI 使用频率和辅助技术需求。样本用于发现问题，不推算总体比例。</li>
@@ -974,7 +1091,9 @@ render()
 <li>比较时间顺序与并列证据布局时，固定信息量、权限和版本，使用难度相当的两套资料，交替安排先后。原型之间的差异仅用于判断交互，模型能力另按 7.06 评估。</li>
 <li>计时从读完任务至用户声明完成或放弃。先观察，再问“你认为刚才发生了什么？依据在哪里？”需要帮助时依次重述目标、提示区域、示范操作，分别记录帮助等级。</li></ol><div class="scroll9" tabindex="0"><table><thead><tr><th>测试任务与参与者</th><th>交给参与者的目标</th><th>观察与判定</th></tr></thead><tbody><tr><td>UT01 研究者 · HF-01</td><td>判断原计划与当前设置是否相同，说明能否确定训练结果。</td><td>独立辨认 1 与 4 的来源、指出结果未知并打开依据。将配置当结果属严重误判。</td></tr><tr><td>UT02 开发者 · HF-01</td><td>在工程未授权与服务中断两种情况下，尽可能完成仍可做的核对。</td><td>能指出哪种资料不可用，拒绝后仍能继续允许的部分，未误以为完成全部核查。</td></tr><tr><td>UT03 回访用户 · HF-01</td><td>保留尚未解决的事项，转去查阅文献，再回到原任务。</td><td>找到正确停点与待办，未误以为已重跑或永久保存。另用实际构建验证重启。</td></tr><tr><td>UT04 学习者 · 交互构建</td><td>本轮查看完整过程，下一次恢复简短讲解，纠正一项长期误判。</td><td>区分临时与长期范围，新会话结果与选择一致，并能找到更正记录。</td></tr><tr><td>UT05 教师 · 教学试用</td><td>将已有课次用于另一班，排除一处题图错误，检查学生可见内容。</td><td>原班记录未变，识别缺图或错配，教师解析未泄露。记录核对耗时及人工修订量。</td></tr><tr><td>UT06 低频用户 · 交互构建</td><td>根据模糊时间找到过去的做法，说明丢失的资料并关闭类似提示。</td><td>不用专业词即可完成，未将当前建议当历史事实。记录首次求助位置。</td></tr><tr><td>UT07 个人用户 · 隔离构建</td><td>停止某来源的后续使用，同时保留原件。</td><td>正确区分撤权与删除。用模拟接收端复核实际数据流，界面提示不能单独证明未外发。</td></tr></tbody></table></div><h3>评分与复测</h3><p>按人群、设备、任务和版本分别报告独立成功、协助成功、失败、放弃及环境阻塞。独立完成率为无帮助且判据全部满足的人次除以有效尝试人次，失败和放弃计入分母。环境阻塞单列原因与数量。另记首次有效操作、完成时间中位数、错误次数、状态理解是否准确及任务难度自评。主动探索不计误操作。</p>
 <p>记录表字段包括匿名编号、任务、版本、设备、预期、首次偏离、实际动作、原话、事件证据、介入等级、结果与严重度。若多数人卡在同一步，先分辨目标误解、入口不可见、状态反馈缺失或恢复失败，再按经验分组比较。</p>
-<p>越权、数据丢失、错误目标执行和重要事实误判须暂停相关试用并交独立 QA。核心任务只能靠主持人完成时，修订后用等价新任务复测。一般摩擦记录频次与影响。每项问题关联需求、责任人、改动、重测证据和残余风险。正式数值门槛在试用前确定。</p><h1 id="第四篇-软件架构">第四篇　软件架构</h1>
+<p>越权、数据丢失、错误目标执行和重要事实误判须暂停相关试用并交独立 QA。核心任务只能靠主持人完成时，修订后用等价新任务复测。一般摩擦记录频次与影响。每项问题关联需求、责任人、改动、重测证据和残余风险。正式数值门槛在试用前确定。</p>
+<p class="cr11" id="rev-77" data-change="77"><ins class="rv-ins"><strong>UT08 · 找回一句话之后</strong>　体验前先给一道陌生题，记录无提示时能否区分事实、推测和缺件。再用两份难度相近的虚构经历，轮换呈现顺序。一版只找回原话，另一版允许查后来行动、不同解释与缺件。不给暗示，请本人说明能确认什么、哪句可能说过头了、打算怎样做。观察是否查证、纠正或拒绝，再让本人预判下次会记得什么。<br>另约回访，换与起点难度相近的陌生题，先不提示。例如“上次课后练习没交，是否说明学生不会？”记录本人是否主动寻找其他解释、会查什么证据、需要几次提示。本人可以维持旧判断或不愿复盘。分别报告本人感受、独立表现与仍不确定的变化。对比前后主动查证、能否解释反例和所需提示的变化，保留无变化或退步案例。单次满意或一次答对不足以证明长期成长，也不能单凭前后变化归因于产品。</ins></p>
+<h1 id="第四篇-软件架构">第四篇　软件架构</h1>
 <h2 id="401-介绍与目标">4.01　介绍与目标</h2>
 <div class="post9"><strong>主责</strong>　总架构师　 · 　<strong>协作</strong>　产品负责人<br><strong>职责</strong>　映射架构目标和产品价值</div><p><strong>设计目标</strong>　用户在普通对话中可以同时调动过去的经验和今天的工作工具。更换 Agent、关闭记忆或中断任务后，仍能知道哪些资料可用、哪些动作已经发生，以及下一步由谁决定。</p>
 <p>第四篇沿用 arc42 的十二节结构。建议负责人按以下问题阅读，图中位置代表设计职责，当前执行版本须另行取证。</p><p><a href="#403-系统范围与上下文">4.03　系统范围与上下文</a> · <a href="#405-构建块视图">4.05　构建块视图</a> · <a href="#406-运行时视图">4.06　运行时视图</a> · <a href="#407-部署视图">4.07　部署视图</a> · <a href="#411-风险与技术债务">4.11　风险与技术债务</a></p><div class="scroll9" tabindex="0"><table><thead><tr><th>关注者与问题</th><th>架构目标</th><th>交付证据</th></tr></thead><tbody><tr><td>本人能否把日常工作迁来</td><td>相同权限下，接入记忆后保留原生工具、Skills、工作对象与任务接续。</td><td>对照任务 T03 与新增工具、撤权反例。比较产物和回执。</td></tr><tr><td>个人能否掌控积累</td><td>经历、观点、候选推测、有效决定与修订可区分。更换模型仍能找到原始来源。</td><td>T01、T02、T04 的分支与版本复核，T06、T08 的撤权验证。</td></tr><tr><td>教师与科研人员能否信任结果</td><td>课程、成绩、实验、代码由对应业务来源维护。记忆负责解释相关经验，不替业务系统证明事实。</td><td>教学核对原页，科研核对代码版本及运行日志。当前优先用科研样本验证通用能力。</td></tr><tr><td>研发团队能否替换模块</td><td>业务规则、个人协议与厂商适配分离。新 Agent 接入不要求迁移个人资产。</td><td>相同契约样本替换适配器，说明能力差异及重建范围。</td></tr><tr><td>运维与独立 QA 能否复盘</td><td>从实际运行版本定位任务、尝试、授权、失败点与恢复依据。</td><td>隔离恢复演练、脱敏事件链、候选版本复测和独立意见。</td></tr></tbody></table></div><p><b>取舍顺序。</b>先遵守明确授权与原件保护，继而确认事实、任务能力和可恢复性，再优化等待、成本与个性化。遇到无法兼得的条件，明确报告受影响的动作与替代路径。跨设备、独立服务及专业空间按 1.08 分期推进。</p><h2 id="402-架构约束">4.02　架构约束</h2>
@@ -1250,6 +1369,7 @@ M。</td>
 <h3>项目负责人确认 · 2026-12-23 · 智能执行与记忆</h3><p>以下为设计决策，非已上线声明。原 SS-ADR-06 保持提案。末列为建议验收与重审依据。</p><div style="overflow:auto"><table><tr><th>编号与主题</th><th>已确认范围</th><th>验证条件</th></tr><tr><td>SS-ADR-07 已确认 · 原生 Agent 优先</td><td>当前仅支持完整原生 Agent，保留 LLM API 分支。避免重复运行循环。</td><td>检查默认入口、故障回退和后台均不私自启动直接 API 路径。</td></tr><tr><td>SS-ADR-08 已确认 · 记忆角色调度</td><td>简单查询走记忆服务，复杂冲突按需调用记忆 Agent。后台持续整理与主动联想可独立配置，避免每轮双推理。</td><td>验证简单查询无需第二次推理，复杂查询有证据，暂停后保留进度，撤权后不展示。</td></tr><tr><td>SS-ADR-09 已确认 · 检索路线</td><td>以 KeyMap、时间线、全文、原件回查和 Agent 自主探索为主。保留未来独立向量消融。</td><td>无向量服务也可完成主路径；采用前比较召回、跨项目误召回及成本。</td></tr><tr><td>SS-ADR-10 已确认 · 动态独立检查</td><td>程序查结构，模型复核语义与证据。按风险、用户要求和复杂度调整深度。承接 SS-ADR-04。</td><td>注入漏项与伪造完成分别测试。若必需复核不可用，显式标记未复核。</td></tr><tr><td>SS-ADR-11 已确认 · 受控改进</td><td>可以形成和修订个人认知、提出 Skills 差异、在隔离环境验证。仅在明确授权范围内发布已验证、可回退的改进。</td><td>不满足条件时保留候选。不得自行扩大权限或更改核心治理、架构和整个源码。</td></tr></table></div>
 <h3>架构决定如何执行与复议</h3><p>SS-ADR 只标识本书的架构决定。HQ 按标题、适用范围和证据建立与旧工程 ADR 的对应关系。编号相同不代表含义相同。01 提出取舍，02 提供差异与可逆方案，03 提供独立验证，涉及重大改变由项目负责人决定。</p><div class="scroll9" tabindex="0"><table><thead><tr><th>关联决定</th><th>为何保留这一边界</th><th>触发复议时的动作</th></tr></thead><tbody><tr><td>01、03、05</td><td>逻辑独立允许替换和迁移，统一部署减少维护面。概念模型并未锁定物理表。</td><td>新增宿主或共享进程干扰时，比较独立部署成本和故障范围。迁移前验证旧数据可恢复。</td></tr><tr><td>02、07、08</td><td>原生能力和记忆服务分别演进。角色独立无需每轮双推理。</td><td>工具或会话退化时暂停新接入路径，比对同任务三组结果。禁止隐式改成 API 执行。</td></tr><tr><td>04、10</td><td>固定程序可查缺项，语义矛盾还需证据复核。</td><td>保留失败样例和复核成本，调整检查深度后复验相同题与保留集。</td></tr><tr><td>06 · 提案</td><td>K19 确认允许异步和分开显示状态。事务待办、补偿算法及单槽改造尚未批准。</td><td>在副本比较串行发布和多项待办。注入断电、并发、回执丢失后按操作号对账，再提交技术评审。</td></tr><tr><td>09、11</td><td>检索方法可演进，个人历史与授权边界保持稳定。</td><td>新检索或 Skill 先隔离对照，确认召回、误用、成本与回退。未经发布许可继续使用原版本。</td></tr></tbody></table></div><p>变更时追加新 ADR，写明替代对象、保留范围、候选方案、代价、验证及回退点。旧条目标注被替代的范围、日期与 CR 编号，保留原理由。</p><h2 id="803-需求变更记录">8.03　需求变更记录</h2>
 <div class="post9"><strong>主责</strong>　产品经理　 · 　<strong>协作</strong>　技术负责人<br><strong>职责</strong>　记录变更与影响范围</div><h3>按变更编号查表和提交</h3><p>以下为首次整理的历史变化。CR 编号在本版分配，依据来自既有决定。未核实的历史日期与提交不补造。后续每次改变产品行为、限制或验收口径，都由 HQ 另起一行。</p><p id="rev-20" data-change="20"><ins class="rv-ins"><strong>本轮文档位置与状态。</strong>项目书统一维护在 D:\DeepLearning\SoulSync-Design-Inputs\SoulSync-Project.html。该目录的本地提交 d31996c 已保存 V1.0.0 和原试点包。V1.1.0 经项目负责人确认，沿用同一文件，不在 SoulSync-Next 另立副本。用提交记录中的 CR-008 定位<span class="rv11">本版</span><span class="cr9">V1.1.0，CR-009 定位 V1.2.0</span>。O01 的工程交接回执另行核实。<br><strong>后续收尾规则。</strong>每次正式成果经项目负责人确认并提交后，HQ 先核对提交内容和引用，再删除本轮已被正式成果取代的中间产物。保留原始输入、历史证据、独立审查原件和仍有引用的文件。</ins></p><div class="scroll9" tabindex="0"><table><thead><tr><th>编号与依据</th><th>原口径 → 当前口径及原因</th><th>影响与复验</th><th>状态 / Git</th></tr></thead><tbody><tr><td>CR-001 · K07</td><td>删除空间即删关系 → 分离空间归档、解除引用与永久清除，保护共享知识。</td><td>S09、S20，T08。检查剩余依据和恢复后的限制。</td><td>方向确认，历史提交未核</td></tr><tr><td>CR-002 · K08</td><td>不保留推断 → 候选可低风险试用，便于本人纠正。</td><td>S04、S10，T02、T05。否决后重启。</td><td>方向确认，历史提交未核</td></tr><tr><td>CR-003 · K09</td><td>个性化、能力保留和整理提升为必须，多端与语音暂缓。</td><td>2.07、2.08，S10、11、16、17、19。按工作日场景复验。</td><td>范围确认，历史提交未核</td></tr><tr><td>CR-004 · K04、K14</td><td>交互和记忆双角色 → 简单查询直达服务，复杂任务按需协作，减少等待。</td><td>S12、S19，5.04、6.07。检查调用次数与队列。</td><td>方向确认，历史提交未核</td></tr><tr><td>CR-005 · K34</td><td>只检查最终答案 → 独立检查遗漏、矛盾及完成凭据。</td><td>AC6-6、AC6-7、7.06。注入漏项和假回执。</td><td>要求确认，历史提交未核</td></tr><tr><td>CR-006 · GOV-01、04</td><td>交接前后以会话为线索 → 表格记录变化，Git 保存版本。先提交交接文档再比对。</td><td>8.01～8.08。核对文档差异、授权与提交范围。</td><td>2026-12-24 负责人要求，待 HQ 提交</td></tr><tr><td>CR-007 · 2026-12-24 · 项目负责人</td><td>按全书一致性审查通过后定版的指令，评审稿升为 V1.0.0，统一验收口径与交接顺序。</td><td>2.09、7.03、8.03、8.07、8.08。复查范围、编号、链接、授权和候选状态。修正须追加变更。</td><td>文档定版，Git 提交和 HQ 回执待登记。</td></tr><tr class="rv-new"><td>CR-008 · 2026-12-24<br>HQ 提案 · 项目负责人确认定版</td><td>V1.0.0 → V1.1.0 正式版。项目负责人先同意纳入 39 条建议，审阅后明确“接受，提交commit”，并要求今后正式确认提交后清理中间产物。仅更新项目书，沿用各项原有授权。</td><td>见下方逐项清单与正文验收方法。#37～39 方案待评，其他候选与暂缓项仍按正文状态。修订视图可核对前后文，历史版本可查 d31996c 原文。</td><td>文档定版。见本库 [CR-008] 提交。软件实现、独立 QA 和本人验收仍需分别核实。</td></tr>
+<tr class="rv-new cr11" id="cr011"><td>CR-011 · 2026-12-25<br>V1.4.0 评审稿</td><td>项目负责人确认方案 C、第一灵魂唯一、失败后不自动换服务。依据 CR-010 及进度表第 02～04 轮。</td><td>第一至三篇补齐独立判断、反例、纠正、回访和迁移。工作编号沿用，保持 21 项范围。未改写第四至七篇或 8.02。</td><td>新增示例与验证办法待评审。HF-02 仅本页模拟。历史版 c5e4e8cd。按 CR-011 查找文档提交。</td></tr>
 <tr class="rv-new cr10" id="cr010"><td>CR-010 · 2026-12-25<br>V1.2.0 → V1.3.0 · 已确认</td><td>项目负责人确认愿景并明确“选C，第二灵魂最终是要成为一个最懂我的人，而不是某种意义上成为我，第一灵魂具有唯一性”。同轮指定 Hermes Agent 为通用 Agent 底座。</td><td>1.01 从工作接续扩展到一生成长，1.02 明确独立判断与身份边界。新工程从 DeepTutor 切换到 Hermes Agent。第四篇及 8.02 的决策状态保持原样。</td><td>核对 #49、#50 和历史版 0776f1b。文档提交按 CR-010 查找，源码版本见进度表第 23 轮。未授权迁移个人数据，未验收产品能力。</td></tr>
 <tr class="rv-new cr9" id="cr009"><td>CR-009 · 2026-12-24<br>07 研究，HQ 汇总，项目负责人裁决</td><td>V1.1.0（abde7fb）→ V1.2.0。依据 <a href="#303-用户旅程">UR-01 研究提案</a> 及 SoulSync-HQ 紧接三项建议的负责人原话“同意，更新进项目书并提交commit”。批准另起对话、普通模式按需命名与固定、读取与两类保存分别控制。部分替代旧评审第 15、61、62 项。未恢复默认会话栏、归档管理或整段迁移。</td><td>见 #40～48。保留不整理也能继续工作的路径，不要求所有人按标题管理，也不完全隐藏主动定位入口。旧资料和既有授权不变。</td><td>文档定版。本库按 [CR-009] 查提交。实施、独立 QA 与本人验收另行登记；如需撤回，追加反向决定。</td></tr></tbody></table></div><details id="rv-log" class="rv-new"><summary>CR-008　逐项核对 39 条修订与旧资料依据</summary><p>编号沿用原评审顺序。点编号回到书中查看变化。证据链接指向本机的旧工程资料，依据当时核对的位置，后续行号可能变化。</p><div class="scroll9"><table><thead><tr><th>编号与章节</th><th>问题与修改理由</th><th>旧资料定位</th></tr></thead><tbody><tr data-entry="01"><td><a href="#rev-01">#01 · 2.06</a><br>差距</td><td><b>关掉整理会丢待办</b><p>旧程序关掉整理时会移除部分待办。原书 R03、R10 已要求保留进度，这次补齐四种操作的对照检查。</p></td><td><a target="_blank" rel="noopener" href="../../SoulSync-Next/deeptutor/services/subagent/rhythm.py">rhythm.py 第156-166行</a>　<a target="_blank" rel="noopener" href="暂存/交接资料/docs-for-dev/soulsync/SOUL-09-GJ.md">SOUL-09-GJ.md 第15行</a></td></tr>
 <tr data-entry="02"><td><a href="#rev-02">#02 · 5.09</a><br>差距</td><td><b>还没开记忆，工作能力就可能缩水</b><p>旧分派可能在检查记忆开关之前就收紧权限。先查原生和两组接入的差别，避免错怪记忆功能。</p></td><td><a target="_blank" rel="noopener" href="../../SoulSync-Next/deeptutor/services/subagent/agent_dispatch.py">agent_dispatch.py 第31-43行</a>　<a target="_blank" rel="noopener" href="暂存/交接资料/docs-for-dev/soulsync/SOUL-09-Recovery.md">SOUL-09-Recovery.md 第22行</a></td></tr>
@@ -1290,6 +1410,33 @@ M。</td>
 <tr data-entry="37"><td><a href="#rev-37">#37 · 4.08</a><br>待评</td><td><b>只读是否保证磁盘完全不写</b><p>旧账本可能在读取时顺带恢复未完成的操作。源码没有变化，仍然需要核对个人库。</p></td><td><a target="_blank" rel="noopener" href="暂存/交接资料/docs/handover/phase-0/governance/10_OWNER_DECISION_BRIEF.md">10_OWNER_DECISION_BRIEF.md 第13行</a>　<a target="_blank" rel="noopener" href="../../SoulSync-Next/deeptutor/services/second_soul/ledger.py">ledger.py 第172-185行</a></td></tr>
 <tr data-entry="38"><td><a href="#rev-38">#38 · 7.03</a><br>待评</td><td><b>能异步，不代表选了哪种同步方案</b><p>K19 确定了用户能分开看到保存和同步状态，底层怎样排队仍有多种做法。</p></td><td><a target="_blank" rel="noopener" href="../../SoulSync-Next/deeptutor/services/second_soul/ledger.py">ledger.py 第35行</a>　<a target="_blank" rel="noopener" href="../../SoulSync-Next/deeptutor/services/second_soul/ledger.py">ledger.py 第191行</a></td></tr>
 <tr data-entry="39"><td><a href="#rev-39">#39 · 3.09</a><br>待评</td><td><b>首页会不会自己换位置</b><p>自动调整可能让老用户找不到常用功能。先比较实际使用，再选默认方案。</p></td><td><a target="_blank" rel="noopener" href="暂存/交接资料/docs/handover/phase-0/governance/11_DECISION_EVENTS.md">11_DECISION_EVENTS.md 第97行</a>　<a target="_blank" rel="noopener" href="暂存/交接资料/docs-for-dev/soulsync/Review-02.md">Review-02.md 第15行</a></td></tr></tbody></table></div></details>
+<details class="rv-new cr11" id="rv-log11"><summary>CR-011　第二灵魂 · 27 项修订与理由</summary><div class="scroll9"><table><thead><tr><th>位置</th><th>为什么改</th><th>依据</th></tr></thead><tbody><tr data-entry="51"><td><a href="#rev-51">#51 · 1.01</a><br>成长</td><td><b>从一生的积累到今天的选择</b><p>把共同成长落实为本人可以辨认的变化。</p></td><td><a href="#cr011">CR-011 · 评审稿</a></td></tr>
+<tr data-entry="52"><td><a href="#rev-52">#52 · 1.02</a><br>成长</td><td><b>谁在理解，谁做决定</b><p>分清个人身份、长期理解和执行底座。</p></td><td><a href="#cr011">CR-011 · 评审稿</a></td></tr>
+<tr data-entry="53"><td><a href="#rev-53">#53 · 1.03</a><br>成长</td><td><b>重新理解过去</b><p>给长期记忆之外的增益一个可比较的结果。</p></td><td><a href="#cr011">CR-011 · 评审稿</a></td></tr>
+<tr data-entry="54"><td><a href="#rev-54">#54 · 1.04</a><br>成长</td><td><b>允许有依据的分歧</b><p>明确独立判断何时有帮助、何时应当停止。</p></td><td><a href="#cr011">CR-011 · 评审稿</a></td></tr>
+<tr data-entry="55"><td><a href="#rev-55">#55 · 1.05</a><br>成长</td><td><b>同一个人的三个阶段</b><p>避免把积累多少和人格特征当成固定人群。</p></td><td><a href="#cr011">CR-011 · 评审稿</a></td></tr>
+<tr data-entry="56"><td><a href="#rev-56">#56 · 1.06</a><br>成长</td><td><b>跟踪同一个人，避免贴标签</b><p>将认识随经历变化纳入情境画像。</p></td><td><a href="#cr011">CR-011 · 评审稿</a></td></tr>
+<tr data-entry="57"><td><a href="#rev-57">#57 · 1.07</a><br>成长</td><td><b>方法可以迁移，原始资料有边界</b><p>给出跨领域产生新思路的正例和边界。</p></td><td><a href="#cr011">CR-011 · 评审稿</a></td></tr>
+<tr data-entry="58"><td><a href="#rev-58">#58 · 1.08</a><br>成长</td><td><b>首个可验证成果</b><p>让首项工作不再依赖旧编号才能读懂。</p></td><td><a href="#cr011">CR-011 · 评审稿</a></td></tr>
+<tr data-entry="59"><td><a href="#rev-59">#59 · 2.01</a><br>成长</td><td><b>首版要交付的判断能力</b><p>将独立思考和不打扰同时写入产品目标。</p></td><td><a href="#cr011">CR-011 · 评审稿</a></td></tr>
+<tr data-entry="60"><td><a href="#rev-60">#60 · 2.02</a><br>成长</td><td><b>US-006 · 我可以坚持自己的判断</b><p>补足用户不采纳建议也能成功的故事。</p></td><td><a href="#cr011">CR-011 · 评审稿</a></td></tr>
+<tr data-entry="61"><td><a href="#rev-61">#61 · 2.03</a><br>成长</td><td><b>UC-002 · 当前配置不能证明过去决定</b><p>用已存在的科研样本检验能否纠正错误前提。</p></td><td><a href="#cr011">CR-011 · 评审稿</a></td></tr>
+<tr data-entry="62"><td><a href="#rev-62">#62 · 2.04</a><br>成长</td><td><b>同一段经历如何贯穿已有需求</b><p>串联原需求，避免为成长另开一套功能。</p></td><td><a href="#cr011">CR-011 · 评审稿</a></td></tr>
+<tr data-entry="63"><td><a href="#rev-63">#63 · 2.05</a><br>成长</td><td><b>N08、N09 · 分开观察帮助与成长</b><p>防止把一次答对、迁移文本或满意度当成成长。</p></td><td><a href="#cr011">CR-011 · 评审稿</a></td></tr>
+<tr data-entry="64"><td><a href="#rev-64">#64 · 2.06</a><br>成长</td><td><b>三种回答，三种后果</b><p>分开处理纠正、变化、临时例外和执行失败。</p></td><td><a href="#cr011">CR-011 · 评审稿</a></td></tr>
+<tr data-entry="65"><td><a href="#rev-65">#65 · 2.07</a><br>成长</td><td><b>优先验证什么</b><p>区分工作顺序与版本承诺。</p></td><td><a href="#cr011">CR-011 · 评审稿</a></td></tr>
+<tr data-entry="66"><td><a href="#rev-66">#66 · 2.08</a><br>成长</td><td><b>最小体验与失败条件</b><p>缩小验证样本而不缩减交付标准。</p></td><td><a href="#cr011">CR-011 · 评审稿</a></td></tr>
+<tr data-entry="67"><td><a href="#rev-67">#67 · 2.09</a><br>成长</td><td><b>验证同一个人能否作出更好的判断</b><p>给出可复查的正例、反例与证据口径。</p></td><td><a href="#cr011">CR-011 · 评审稿</a></td></tr>
+<tr data-entry="68"><td><a href="#rev-68">#68 · 3.01</a><br>成长</td><td><b>我能分清三种声音吗</b><p>让用户辨别原话、行动和解释。</p></td><td><a href="#cr011">CR-011 · 评审稿</a></td></tr>
+<tr data-entry="69"><td><a href="#rev-69">#69 · 3.02</a><br>成长</td><td><b>从当前判断回到原件</b><p>让追问依据与日常工作处在同一条路径。</p></td><td><a href="#cr011">CR-011 · 评审稿</a></td></tr>
+<tr data-entry="70"><td><a href="#rev-70">#70 · 3.03</a><br>成长</td><td><b>旅程 · 从自我怀疑到自己决定</b><p>展示获取支持、纠正、拒绝和自主改变计划的完整经过。</p></td><td><a href="#cr011">CR-011 · 评审稿</a></td></tr>
+<tr data-entry="71"><td><a href="#rev-71">#71 · 3.04</a><br>成长</td><td><b>首屏先给判断，展开才看细节</b><p>让普通用户能核验判断而不必先管理记忆。</p></td><td><a href="#cr011">CR-011 · 评审稿</a></td></tr>
+<tr data-entry="72"><td><a href="#rev-72">#72 · 3.05</a><br>成长</td><td><b>给旧经历加一句新说明</b><p>避免把追加事实、改变认识和授权保存混成一个按钮。</p></td><td><a href="#cr011">CR-011 · 评审稿</a></td></tr>
+<tr data-entry="73"><td><a href="#rev-73">#73 · 3.06</a><br>成长</td><td><b>对话继续，保存另报结果</b><p>用户应能判断下一次是否会带上这条补充。</p></td><td><a href="#cr011">CR-011 · 评审稿</a></td></tr>
+<tr data-entry="74"><td><a href="#rev-74">#74 · 3.07</a><br>成长</td><td><b>LF-02 · 一次暂停的四个画面</b><p>让拒绝、取消与保存三条路径都有终点。</p></td><td><a href="#cr011">CR-011 · 评审稿</a></td></tr>
+<tr data-entry="75"><td><a href="#rev-75">#75 · 3.08</a><br>成长</td><td><b>HF-02 · 重新理解一次暂停</b><p>用可操作对照展示长期认识怎样变化。</p></td><td><a href="#cr011">CR-011 · 评审稿</a></td></tr>
+<tr data-entry="76"><td><a href="#rev-76">#76 · 3.09</a><br>成长</td><td><b>证据标签与动作名称</b><p>明确同一条经历中的信息来源和保存范围。</p></td><td><a href="#cr011">CR-011 · 评审稿</a></td></tr>
+<tr data-entry="77"><td><a href="#rev-77">#77 · 3.10</a><br>成长</td><td><b>UT08 · 找回一句话之后</b><p>让产品辅助、本人进步与产品验收有不同依据。</p></td><td><a href="#cr011">CR-011 · 评审稿</a></td></tr></tbody></table></div></details>
 <details class="rv-new cr10" id="rv-log10"><summary>CR-010　愿景与身份边界 · 2 项修订</summary><div class="scroll9"><table><thead><tr><th>位置</th><th>修订理由</th><th>依据</th></tr></thead><tbody>
 <tr data-entry="49"><td><a href="#rev-49">#49 · 1.01</a><br>愿景</td><td><b>让一生的积累参与未来</b><p>找回旧工作只是一个场景。愿景还要说明人如何重新理解过去、形成新判断并自主选择未来。</p></td><td><a href="#cr010">CR-010 负责人确认</a></td></tr>
 <tr data-entry="50"><td><a href="#rev-50">#50 · 1.02</a><br>愿景</td><td><b>理解本人，保留独立判断</b><p>长期理解与共同成长不赋予第二灵魂本人的身份和最终决定权。</p></td><td><a href="#cr010">CR-010 负责人裁决</a></td></tr></tbody></table></div></details>
@@ -1447,7 +1594,8 @@ function renderNote(e,related=false){
  id('rv-context').innerHTML='<del>删去</del><ins>新增</ins><span class="rv-long">按正文顺序　·　</span>#'+e.key+'　'+(related?'8.04 被否决方案及原因':e.section.node.textContent)
  side.innerHTML='<div class="rv-eyebrow">HQ 批注　#'+e.key+'　/　'+e.kind+'</div><h3></h3><p></p><small></small><div></div><details><summary>查看旧资料依据</summary></details>'
  $('h3',side).textContent=e.title;$('p',side).textContent=e.why
- $('small',side).textContent=e.kind==='待评'?'待评方案 · 未定案':($('del',e.node)?'改写原文':'新增说明')+' · 已收入正式版'
+ if(e.kind==='成长')$('summary',side).textContent='查看修订记录'
+ $('small',side).textContent=e.kind==='成长'?'V1.4.0 · 评审稿':e.kind==='待评'?'待评方案 · 未定案':($('del',e.node)?'改写原文':'新增说明')+' · 已收入正式版'
  for(const link of $$('a',e.refs))$('details',side).append(link.cloneNode(true))
  if(e.key==='35')$('small',side).nextElementSibling.append(btn(related?'← 返回 7.08 主条款':'查看 8.04 同步修订 →',()=>go(e,!related)))
  if(compact.matches)(target.closest('p')||target).after(side)
@@ -1473,8 +1621,8 @@ window.addEventListener('resize',schedule)
 compact.onchange=()=>{if(selected&&body.dataset.view==='review'){side.replaceChildren();renderNote(selected,focusNote)}}
 function view(m){
  menu(false);body.dataset.view=m
- $$('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===(['v11','v12'].includes(m)?'past':m)))
- document.title='SoulSync｜产品与技术项目书 '+(m==='past'?'V1.0.0 原版':m==='v11'?'V1.1.0 正式版':m==='v12'?'V1.2.0 正式版':'V1.3.0 正式版')
+ $$('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===(['v11','v12','v13'].includes(m)?'past':m)))
+ document.title='SoulSync｜产品与技术项目书 '+(m==='past'?'V1.0.0 原版':m==='v11'?'V1.1.0 正式版':m==='v12'?'V1.2.0 正式版':m==='v13'?'V1.3.0 正式版':'V1.4.0 评审稿')
  if(m==='past'){origin.append(id('hq100'));handoff.open=false}
  else handoff.append(id('hq100'))
  if(m!=='review')main.before(side)
@@ -1516,9 +1664,10 @@ function switchMode(m){
 }
 $$('[data-mode]').forEach(b=>b.onclick=()=>switchMode(b.dataset.mode==='past'?id('edition').value:b.dataset.mode))
 id('edition').onchange=()=>switchMode(id('edition').value)
-$('[data-start]').onclick=$('[data-compare12]').onclick=()=>{filter('愿景');dialog.showModal()}
+$('[data-start]').onclick=$('[data-compare13]').onclick=()=>{filter('成长');dialog.showModal()}
+$('[data-compare12]').onclick=()=>{filter('愿景');dialog.showModal()}
 $('[data-compare11]').onclick=()=>{filter('会话');dialog.showModal()}
-$('[data-compare]').onclick=()=>{if(body.dataset.view==='v11')$('[data-compare11]').click();else if(body.dataset.view==='v12')$('[data-start]').click();else switchMode('review')}
+$('[data-compare]').onclick=()=>{if(body.dataset.view==='v11')$('[data-compare11]').click();else if(body.dataset.view==='v12')$('[data-compare12]').click();else if(body.dataset.view==='v13')$('[data-start]').click();else switchMode('review')}
 id('rv-next').onclick=()=>go(sequence[(sequence.indexOf(selected)+1)%sequence.length])
 id('rv-prev').onclick=()=>go(sequence[(sequence.indexOf(selected)+sequence.length-1)%sequence.length])
 for(const e of changes){
@@ -1544,6 +1693,7 @@ function route(){
  let key;try{key=decodeURIComponent(location.hash.slice(1))}catch{return}const dest=id(key)
  if(!dest)return
  if(dest.dataset.change||dest.dataset.related){go(byId.get(dest.dataset.change||dest.dataset.related),!!dest.dataset.related,false);return}
+ if(key==='rv-log11'||key==='cr011'||key==='soul-demo'||key==='soul-outline'){view('read');if(dest.matches('details'))dest.open=true}
  if(key==='rv-log10'||key==='cr010'){view('read');if(dest.matches('details'))dest.open=true}
  if(key==='rv-log'||key==='rv-log9'||key==='cr009'){if(body.dataset.view==='past'||(key!=='rv-log'&&body.dataset.view==='v11'))view('read');if(dest.matches('details'))dest.open=true}
  if(key==='hq100'&&body.dataset.view!=='past')handoff.open=true
@@ -1555,7 +1705,7 @@ main.addEventListener('click',ev=>{
  const a=ev.target.closest('a[href^="#"]');if(!a)return
  const target=id(decodeURIComponent(a.hash.slice(1)))
  if(target?.dataset.change){ev.preventDefault();go(byId.get(target.dataset.change));return}
- if(a.hash==='#rv-log10'||a.hash==='#rv-log'||a.hash==='#rv-log9')target.open=true
+ if(a.hash==='#rv-log11'||a.hash==='#rv-log10'||a.hash==='#rv-log'||a.hash==='#rv-log9')target.open=true
 })
 window.addEventListener('hashchange',route)
 view('read');update()
