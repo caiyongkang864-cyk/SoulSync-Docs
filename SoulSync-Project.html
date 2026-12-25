@@ -1215,7 +1215,7 @@ render()
 <small>00 定位的原始批注回合　01a2979a-8349-7d73-9cf1-b56ddefd738d · 01a297c6-4802-7012-9e49-f1f031a72cf6</small></details><section id="smp12" class="cr17"><div id="rev-103" data-change="103"><ins class="rv-ins"><strong>第 12 轮　S6-01 · 读懂 SMP 0.8</strong></ins></div>
 <h2>SMP 0.8 · 一句话怎样查回原件</h2>
 <p>旧工程 SoulSync-Next @ 4c22936 的静态推演。宿主是握有资料库和授权的本机程序。Agent 只能在宿主给出的范围内查阅。</p>
-<details id="walk12-example" open><summary>“谁说要把预览改成四页？原先是几页？”</summary>
+<details id="walk12-example" open><summary>smp.py · SoulSession.call → smp08.py · Projection.find / read / past ｜ “谁说要把预览改成四页？原先是几页？”</summary>
 <pre>助手先找“预览”这条记录，读原话确认是谁说的，再翻上一版核对页数。下面用一份假设的资料手推。
 
 ① 先拿查阅凭条。助手选用 0.8 版，要求能核对证据，并请求启动时多带一些记录。
@@ -1235,7 +1235,7 @@ render()
 字段对照　查阅凭条即快照。实际请求沿用服务发回的编号，每个都是 32 位小写十六进制字符串。
 本例请求等级 C，实际等级 B，必需能力列表只含 evidence。历史起点为 0，数量为 2。
 〔smp.py:49–81、237–309、332–458；smp08.py:9–29、135–213、234–337；smp.schema.json:4–204。未运行旧程序。〕</pre></details>
-<div class="lead10"><b>按问题查阅</b><br><a href="#walk12-start">服务怎么启动</a><a href="#walk12-format">能传什么</a><a href="#walk12-session">什么时候会失败</a><a href="#walk12-view">编号从哪来</a><br><a href="#walk12-describe">能查什么</a><a href="#walk12-find">找线索</a><a href="#walk12-read">看原文</a><a href="#walk12-history">查旧版</a><a href="#walk12-citation">核对引文</a><a href="#walk12-methods">挑选方法</a></div><details id="walk12-start"><summary>谁打开资料，谁等结果</summary>
+<div class="lead10"><b>按问题查阅</b><br><a href="#walk12-start">服务怎么启动</a><a href="#walk12-format">能传什么</a><a href="#walk12-session">什么时候会失败</a><a href="#walk12-view">编号从哪来</a><br><a href="#walk12-describe">能查什么</a><a href="#walk12-find">找线索</a><a href="#walk12-read">看原文</a><a href="#walk12-history">查旧版</a><a href="#walk12-citation">核对引文</a><a href="#walk12-methods">挑选方法</a></div><details id="walk12-start"><summary>smp_server.py · main / serve / call_tool → smp.py · SoulSession.call ｜ 谁打开资料，谁等结果</summary>
 <pre>宿主启动本机服务。服务先从进程环境取走授权编号和资料库路径，两个值都从环境移除。
     若缺编号、缺路径或路径下没有 memory.db，停止启动。
     否则打开库，拿授权编号试取可见资料。打开或试取出错，同样停止。
@@ -1255,7 +1255,7 @@ render()
         若结果有 code 就标成错误，否则标成成功。
         把同一结果作为 JSON 文本和结构化数据一起交还客户端。
     连接处理结束后退出输入输出环境。这里没有规定页面如何显示结果。</pre></details>
-<details id="walk12-format"><summary>格式文件管哪些字段，实际请求怎样检查</summary>
+<details id="walk12-format"><summary>smp.schema.json · $defs / oneOf ｜ smp.py · schema ｜ smp08.py · contracts ｜ 格式文件管哪些字段，实际请求怎样检查</summary>
 <pre>格式声明不执行查询。生成器复制旧版字段定义，再给新版增加能力、目录、变化、附件和证据字段。
     描述范围 soul_describe 可以不带字段。可选版本、等级、技能、支持的扩展、必需能力。
     找线索 soul_find 必须带快照。可选关键词、分类、日期、关联、目录及分页条件。
@@ -1272,7 +1272,7 @@ render()
     结果头指明协议、版本、操作、请求和实际等级、只读权限、快照及扩展。
     数据按操作分别装目录及初始内容、查询结果、展开内容或历史。失败直接交回错误码对象。
 〔smp.schema.json:205–434、435–700、701–1780、1781–2211、2212–2376；smp.py:121–156、400–434〕</pre></details>
-<details id="walk12-session"><summary>每次请求都怎样开始、分派、交付和失败</summary>
+<details id="walk12-session"><summary>smp.py · SoulSession.call → _request ｜ 每次请求都怎样开始、分派、交付和失败</summary>
 <pre>同一会话一次只处理一项，拿到锁后才往下走。返回或抛错时释放锁。〔smp.py:426–438〕
     若名称不是字符串、工具未知或参数不合入口格式，立即返回 invalid，不取资料。
     若传了每页数量、起点或字节偏移，逐个检查是否真是整数。布尔值和小数类型都不收。
@@ -1298,7 +1298,7 @@ render()
     在内部处理请求时遇到未知引用，返回 unavailable；遇到值错误，返回 invalid。
     这两条分支不另行重置会话。取库、处理、交付期间其余被捕获的异常会重置会话并返回 unavailable。
     不把库错误、路径、参数或授权编号写进错误结果。〔smp.py:435–458〕</pre></details>
-<details id="walk12-describe"><summary>先说能查什么 · 同一次请求先定范围，再给目录</summary>
+<details id="walk12-describe"><summary>smp.py · soul_describe ｜ _request → _describe ｜ 先说能查什么 · 同一次请求先定范围，再给目录</summary>
 <pre>收到描述请求后，从参数取版本，未给就沿用会话版本。
     若版本不在支持表中，或要求的能力有一项不在证据、变化、目录导航三项中，返回 unsupported。
     若明确给了等级，取该等级。否则已有快照且点名技能时沿用上次请求等级，其余情况取 A。
@@ -1325,7 +1325,7 @@ render()
         若要求高于实际等级，跳过；否则追加摘要字段、正文和记录引用号。
         加到第 20 条就结束循环，不足 20 条则读到表尾。
     把数据交回会话，由会话补上快照等结果头并检查交付。</pre></details>
-<details id="walk12-view"><summary>怎样把可见资料变成能逐个展开的编号</summary>
+<details id="walk12-view"><summary>smp08.py · Projection.token → smp.py · SoulSession._reference ｜ 怎样把可见资料变成能逐个展开的编号</summary>
 <pre>每次 0.8 查找、读取或查历史，都从这次取得的可见资料重新整理。〔smp.py:368–377；smp08.py:87–133〕
     先把当前记录按修订号放入版本表，再逐条放入各条历史链中的版本。
     对每个版本，从第一条来源起逐条取出，用“修订号和来源位置”这一对值做键，存入证据表。
@@ -1347,7 +1347,7 @@ render()
     补入正文、空间、人物、主题、维度、获知时间、生效时间、确认时间、变化原因及归因来源。
     上一版在版本表内就给上一版编号，否则留空。逐项挑出支撑原因的来源，放入对应证据号。
     把详情交回读取方。若读的是具体版本，再比较该版与当前版的修订号，相同才标为当前。</pre></details>
-<details id="walk12-find"><summary>找线索 · 浏览目录、浏览变化、分组或搜索</summary>
+<details id="walk12-find"><summary>smp.py · soul_find / _find_page → smp08.py · Projection.find ｜ 找线索 · 浏览目录、浏览变化、分组或搜索</summary>
 <pre>拿一份查找参数副本，取出浏览模式并删去这个字段。〔smp.py:329–330、372–377；smp08.py:215–259〕
 若指定浏览模式
     只允许剩下起点和数量。浏览目录时还可带父目录号。多出字段就返回 invalid。
@@ -1369,7 +1369,7 @@ render()
         依次取出索引交回的记录。每条先登记修订号，再把带三类编号的摘要追加到结果。
         最后返回命中列表。零条就返回空列表。
 本模块自行分页时，起点默认 0，数量默认 20，从起点开始取，不含起点加数量那一项。〔smp08.py:100–102〕</pre></details>
-<details id="walk12-read"><summary>读内容 · 同一个读请求按编号分成六条路</summary>
+<details id="walk12-read"><summary>smp.py · soul_read → smp08.py · Projection.read ｜ 读内容 · 同一个读请求按编号分成六条路</summary>
 <pre>先反查编号。找不到或类型不在下面六种内，返回 unavailable。再查额外参数。〔smp08.py:261–270〕
     目录、变化只可加起点和数量，文件只可加字节偏移，其余不能加参数。违反就返回 invalid。
 根据编号只走一条路，每条都把结果交回会话，等共同检查结束再交给客户端。
@@ -1395,7 +1395,7 @@ render()
         逐条看关联。目标不在当前可见记录中就跳过，否则附关系、来源及目标记录号，缺来源填 unknown。
         整理来源，生成摘要并登记修订号，移除摘要中的记录号，补全正文、时间、原因和依据。
         把请求带来的记录号及过滤后的关联放回详情，返回这一条记录。〔smp08.py:147–210、310–320〕</pre></details>
-<details id="walk12-history"><summary>查从前 · 从哪一版开始，什么时候停</summary>
+<details id="walk12-history"><summary>smp.py · soul_history → smp08.py · Projection.past ｜ 查从前 · 从哪一版开始，什么时候停</summary>
 <pre>只接受记录号、修订号或变化号。号未知或类型不符，返回 unavailable。〔smp08.py:100–102、129–133、322–337〕
 若传变化号
     取直接父事件，逐个剔除不在可见事件表里的项，过滤后才取指定的一页。
@@ -1408,7 +1408,7 @@ render()
     对这一页每一版，整理来源，生成摘要并登记修订号，去掉整条记录的编号，补入详情。
         对比当前修订号，写上是否当前版，再追加到结果。〔smp08.py:135–145、177–213〕
     返回版本列表。例如链为丙、乙、甲，指定乙再跳过 1 项，就只剩甲。</pre></details>
-<details id="walk12-citation"><summary>宿主核引文 · 哪一步不符就整批停下</summary>
+<details id="walk12-citation"><summary>smp.py · SoulSession.resolve_evidence → smp08.py · Projection ｜ 宿主核引文 · 哪一步不符就整批停下</summary>
 <pre>可信宿主单独交来快照和引用列表。这个入口没有列入四个只读工具。〔smp.py:237–253、369–377〕
 先锁住同一会话。
     若当前版本不是 0.8、没有快照、编号不相等或已到截止时刻，抛出快照失效的权限错误。
@@ -1423,7 +1423,7 @@ render()
 全部核完，向库再次核对授权、库头和代次。若这时已到期限，仍报快照失效。
     全程无错才把整份列表交给宿主。出错就向调用方抛出，不交还前几条，离开时释放锁。
     这一步没有发布记录，也没有把引文所述的主张改成已确认。〔smp.py:237–239、274–277〕</pre></details>
-<details id="walk12-methods"><summary>方法怎样指导 Agent · 先挑方法，再由 Agent 决定怎么查</summary>
+<details id="walk12-methods"><summary>smp.py · _describe → memory_skills.py · skills_catalog / read_skill ｜ 方法怎样指导 Agent · 先挑方法，再由 Agent 决定怎么查</summary>
 <pre>服务逐项读方法说明。若传了能力集合，就跳过要求不全的项；空集合和未传不同。
     例如“从目录和变更查证”要求具备目录导航。合格的先只给名称、阶段、标题和适用情形。
     会话再过滤阶段。Agent 想展开某一项，就在描述请求中点名，例如 skill 取 navigate。
