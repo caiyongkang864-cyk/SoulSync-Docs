@@ -1236,7 +1236,7 @@ render()
 @media(max-width:560px){#smp14 details{padding:0 6px}#smp14 .pc14-line{font-size:13px}#smp14 .pc14-index{padding:0 4px 8px}}
 </style>
 <div id="pc14-top"><h2>SMP 0.8 · 中文伪代码与源码对照</h2></div>
-<p>历史版本 4c22936。伪代码逐段从 1 编号，原文沿用文件行号。选择目录中的名称可定位到对应条目。四个 Python 文件含 3 个类、45 个函数定义。JSON 文件按 9 个定义和外层规则阅读。<br>← 表示赋值，= 表示比较。<a href="#smp12">看案例</a> · <a href="../.agents/skills/python-to-chinese-pseudocode/SKILL.md">转换规范</a> · <a href="SoulSync-Progress.html#history">分工与复核</a></p>
+<p>历史版本 4c22936。伪代码逐段从 1 编号，原文沿用文件行号。选择目录中的名称可定位到对应条目。四个 Python 文件含 3 个类、45 个函数定义。JSON 文件按 9 个定义和外层规则阅读。<br>← 表示赋值，= 表示比较。<a href="#smp12">看案例</a> · <a href="README.md#skill">转换规范</a> · <a href="SoulSync-Progress.html#history">分工与复核</a></p>
 <nav class="pc14-nav" aria-label="文件导航"><a href="#pc14-smp">smp.py</a><a href="#pc14-smp08">smp08.py</a><a href="#pc14-memory_skills">memory_skills.py</a><a href="#pc14-smp_server">smp_server.py</a><a href="#pc14-schema">smp.schema.json</a></nav>
 <nav class="pc14-nav" aria-label="工具快捷定位">工具快捷定位<a href="#pc14-smp-25">soul_describe</a><a href="#pc14-smp08-19">soul_find</a><a href="#pc14-smp08-20">soul_read</a><a href="#pc14-smp08-21">soul_history</a></nav>
 <article class="pc14-file" id="pc14-smp"><h3>smp.py · 31 项</h3>
@@ -3111,7 +3111,7 @@ render()
         没有可信变化就不建议提交，许可或预算用完就停，不自行启动下一轮。
     这些说明只指导如何向宿主建议，四个查阅工具没有写入或发布操作。〔memory_skills.py:6–46；smp.py:59–82〕</pre></details>
 <p>源码位置以该提交为准。四个 Python 文件位于 <code>deeptutor/services/second_soul/</code>，格式文件为 <code>docs-for-dev/soulsync/smp-0.8/smp.schema.json</code>。以上未作运行验证。</p>
-</section><!--end12--><p class="cr17"><small>本轮分工　05 制作<a href="../.agents/skills/python-to-chinese-pseudocode/SKILL.md">中文伪代码 Skill</a>，07 用另一段程序试读，01 核查边界，02 重写，03 独立审查，HQ 汇总。<a href="SoulSync-Progress.html#history">查验收记录</a></small></p><div class="pre164"><p><b>02　按调用顺序读旧工程</b>　图 1–6 是文件，图 7–10 是单个工具。四个 Python 实现文件在 deeptutor/services/second_soul/。所有数字均指旧版。</p>
+</section><!--end12--><p class="cr17"><small>本轮分工　05 制作<a href="README.md#skill">中文伪代码 Skill</a>，07 用另一段程序试读，01 核查边界，02 重写，03 独立审查，HQ 汇总。<a href="SoulSync-Progress.html#history">查验收记录</a></small></p><div class="pre164"><p><b>02　按调用顺序读旧工程</b>　图 1–6 是文件，图 7–10 是单个工具。四个 Python 实现文件在 deeptutor/services/second_soul/。所有数字均指旧版。</p>
 
 <section class="cr16 lead10" id="r10-run"><div id="rev-102" data-change="102"><ins class="rv-ins"><strong>第 11 轮　S6-01 · 图 01～10 返修</strong></ins></div>
 <p>02 按六份文件和四个工具返修，01 复核后由 02 补正交付登记与引用处理，HQ 整编。行号只用于本页阅读，原文件位置见各图标题下方。旧版源码走读，未运行服务。</p>
